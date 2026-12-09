@@ -1,0 +1,114 @@
+// ------------------------------------------------------------------
+// LINKS: preencha aqui quando tiver. Link vazio = o botão some ou fica "em breve".
+// ------------------------------------------------------------------
+const LINKS = {
+  catarse: "",          // página da campanha no Catarse
+  trailer: "",          // link do trailer no YouTube (https://www.youtube.com/watch?v=...)
+  youtube: "",          // canal da Nano Solo Games
+  instagram: "",
+  tiktok: "",
+  steam: "",
+};
+const CAMPAIGN_START = new Date("2026-12-15T19:00:00-03:00");
+const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");
+
+// ------------------------------------------------------------------ textos em inglês
+// (o português é o que está no HTML)
+const EN = {
+  "nav.game": "Burnt Island", "nav.support": "Support", "nav.studio": "The studio",
+  "hero.kicker": "Independent studio from Brazil",
+  "hero.lead": "Games made by one person, with a lot of stubbornness and the wish to play together with a lot of people. The first one is on its way.",
+  "hero.cta": "Meet Burnt Island",
+  "bi.tag": "In development", "bi.tagline": "ONLY ONE LEAVES",
+  "bi.lead": "A card battle royale. Sixteen people are dropped on an island that is on fire. Only one leaves alive.",
+  "bi.support": "Back it on Catarse", "bi.trailer": "Watch the trailer",
+  "how.title": "Every match is a new island",
+  "how.1t": "Pick your survivor.", "how.1": "Each class has an edge and a price to pay.",
+  "how.2t": "Search the island.", "how.2": "Every place hides weapons, food, medicine and danger. The longer you search, the more noise you make.",
+  "how.3t": "Fight with the cards you have.", "how.3": "Animals and other players. The winner is whoever knows when to strike, heal or run.",
+  "how.4t": "Run from the fire.", "how.4": "Every round the island burns a little more and pushes everyone to the same place.",
+  "trailer.soon": "Trailer coming soon",
+  "cls.title": "The survivors",
+  "cls.medico": "Medic", "cls.medico.p": "Heals go further and take less time. Can tell if a blood trail is human or animal.", "cls.medico.c": "Hits weaker with weapons.",
+  "cls.soldado": "Soldier", "cls.soldado.p": "More damage with firearms and reloads in half the time.", "cls.soldado.c": "Gets hungry and thirsty faster.",
+  "cls.atleta": "Runner", "cls.atleta.p": "More time on every search, runs away before anyone else and takes less from animals.", "cls.atleta.c": "Starts with a smaller pocket.",
+  "cls.mateiro": "Woodsman", "cls.mateiro.p": "Knows the bush: less hunger and thirst, and food goes further.", "cls.mateiro.c": "Not a good shot.",
+  "cls.batedor": "Scout", "cls.batedor.p": "Sees more of the map and finds the clues first.", "cls.batedor.c": "Starts with less health.",
+  "fauna.title": "The island hunts too", "fauna.onca": "Jaguar", "fauna.jararaca": "Pit viper", "fauna.jacare": "Caiman",
+  "sup.kicker": "Crowdfunding", "sup.title": "Help Burnt Island get off the island",
+  "sup.p1": "The Catarse campaign starts on December 15, 7 pm (Brasília time). It is all or nothing: the money only arrives if the goal is reached. It pays for the online server, the Steam release and the time to finish the game.",
+  "sup.p2": "Backers get the game, a spot in the credits and can get physical rewards, like numbered 3D printed statues.",
+  "sup.btn": "Go to Catarse",
+  "cd.before": "The campaign starts in", "cd.live": "The campaign ends in", "cd.over": "The campaign has ended. Thank you!",
+  "cd.d": "days", "cd.h": "hours", "cd.m": "min", "cd.s": "sec",
+  "about.kicker": "The studio", "about.title": "Small in size, big in will",
+  "about.p1": "Nano Solo Games was born in spare hours, out of pure nerve. Burnt Island is the game I always wanted to play: lots of people in the same match, ranked, that tension of knowing only one gets out alive.",
+  "about.p2": "The plan is to grow into a studio that creates jobs for a lot of people, from programmers to artists.",
+  "ai.title": "About the game's art",
+  "ai.p1": "Burnt Island's current art was generated with artificial intelligence. Without it the project would not exist: today my only income comes from the 3D prints I make, and it does not cover the monthly costs yet.",
+  "ai.p2": "We don't want to take anyone's job. If the game works out, we will hire artists to redo the art in a future update.",
+  "foot.made": "Made in Brazil.",
+  "soon": "coming soon",
+};
+const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve" };
+
+const PT = {};
+document.querySelectorAll("[data-i18n]").forEach(el => { PT[el.dataset.i18n] = el.textContent; });
+Object.assign(PT, PT_EXTRA);
+let lang = localStorage.getItem("lang") || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en");
+const t = k => (lang === "en" ? EN : PT)[k] ?? PT[k] ?? k;
+
+function applyLang() {
+  document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+  document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+  tick();
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
+  lang = b.dataset.lang; localStorage.setItem("lang", lang); applyLang();
+}));
+
+// ------------------------------------------------------------------ links
+function setupLinks() {
+  for (const id of ["btn-catarse", "btn-catarse2"]) {
+    const a = document.getElementById(id);
+    if (LINKS.catarse) { a.href = LINKS.catarse; a.target = "_blank"; a.rel = "noopener"; }
+    else if (id === "btn-catarse2") a.classList.add("off");
+  }
+  const m = LINKS.trailer.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/);
+  if (m) {
+    document.getElementById("video").innerHTML =
+      `<iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" title="Burnt Island trailer" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+  }
+  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse" };
+  const soc = document.getElementById("social");
+  for (const k of ["youtube", "instagram", "tiktok", "steam", "catarse"]) {
+    if (!LINKS[k]) continue;
+    const a = document.createElement("a");
+    a.href = LINKS[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = names[k];
+    soc.appendChild(a);
+  }
+}
+
+// ------------------------------------------------------------------ contagem
+function tick() {
+  const now = new Date();
+  const live = now >= CAMPAIGN_START;
+  const target = live ? CAMPAIGN_END : CAMPAIGN_START;
+  let s = Math.max(0, Math.floor((target - now) / 1000));
+  const label = document.getElementById("cd-label");
+  if (live && s === 0) { label.textContent = t("cd.over"); document.querySelector(".cd-grid").style.display = "none"; return; }
+  label.textContent = t(live ? "cd.live" : "cd.before");
+  const d = Math.floor(s / 86400); s %= 86400;
+  const h = Math.floor(s / 3600); s %= 3600;
+  const m = Math.floor(s / 60);
+  document.getElementById("cd-d").textContent = d;
+  document.getElementById("cd-h").textContent = String(h).padStart(2, "0");
+  document.getElementById("cd-m").textContent = String(m).padStart(2, "0");
+  document.getElementById("cd-s").textContent = String(s % 60).padStart(2, "0");
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+setupLinks();
+applyLang();
+setInterval(tick, 1000);

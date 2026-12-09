@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nano Solo Games | Burnt Island</title>
+<meta name="description" content="Nano Solo Games, estúdio independente brasileiro. Nosso primeiro jogo é Burnt Island, um battle royale de cartas: dezesseis entram na ilha, só um sai vivo.">
+<meta property="og:title" content="Burnt Island | Nano Solo Games">
+<meta property="og:description" content="Battle royale de cartas. Dezesseis entram na ilha, só um sai vivo.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#topo" aria-label="Nano Solo Games">
+    <img src="img/logo-nanosolo.png" alt="Nano Solo Games" class="brand-logo">
+  </a>
+  <nav class="nav-links">
+    <a href="#burnt-island" data-i18n="nav.game">Burnt Island</a>
+    <a href="#apoie" data-i18n="nav.support">Apoie</a>
+    <a href="#estudio" data-i18n="nav.studio">O estúdio</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ESTÚDIO -->
+<section class="studio-hero" id="topo">
+  <div class="watermark" aria-hidden="true">SOLO</div>
+  <div class="wrap">
+    <p class="kicker" data-i18n="hero.kicker">Estúdio independente brasileiro</p>
+    <h1 class="studio-title"><img src="img/logo-nanosolo.png" alt="Nano Solo Games"></h1>
+    <p class="lead" data-i18n="hero.lead">Jogos feitos por uma pessoa só, com muita teimosia e vontade de jogar junto com muita gente. O primeiro deles já está a caminho.</p>
+    <a class="btn btn-orange" href="#burnt-island" data-i18n="hero.cta">Conheça o Burnt Island</a>
+  </div>
+</section>
+
+<!-- BURNT ISLAND -->
+<section class="bi-hero" id="burnt-island">
+  <div class="bi-bg" role="img" aria-label="Sobrevivente olha a ilha pegando fogo"></div>
+  <div class="wrap bi-hero-in">
+    <span class="tag" data-i18n="bi.tag">Em desenvolvimento</span>
+    <div class="bi-logo">
+      <span class="l1">BURNT</span><span class="l2">ISLAND</span><span class="l3" data-i18n="bi.tagline">SÓ UM VAI SOBREVIVER</span>
+    </div>
+    <p class="bi-lead" data-i18n="bi.lead">Battle royale de cartas. Dezesseis pessoas são largadas numa ilha que está pegando fogo. Só uma sai viva.</p>
+    <div class="bi-actions">
+      <a class="btn btn-fire" id="btn-catarse" href="#apoie" data-i18n="bi.support">Apoie no Catarse</a>
+      <a class="btn btn-ghost" id="btn-trailer" href="#trailer" data-i18n="bi.trailer">Ver o trailer</a>
+    </div>
+  </div>
+</section>
+
+<section class="bi-dark">
+  <div class="wrap">
+
+    <div class="pitch">
+      <div class="pitch-text">
+        <h2 class="bi-h2" data-i18n="how.title">Cada partida é uma ilha nova</h2>
+        <ol class="steps">
+          <li><b data-i18n="how.1t">Escolha seu sobrevivente.</b> <span data-i18n="how.1">Cada classe tem uma vantagem e um preço a pagar.</span></li>
+          <li><b data-i18n="how.2t">Vasculhe a ilha.</b> <span data-i18n="how.2">Cada lugar esconde armas, comida, remédio e perigo. Quanto mais tempo você procura, mais barulho faz.</span></li>
+          <li><b data-i18n="how.3t">Lute com as cartas que tem.</b> <span data-i18n="how.3">Animais e outros jogadores. Ganha quem souber a hora de atacar, se curar ou fugir.</span></li>
+          <li><b data-i18n="how.4t">Fuja do fogo.</b> <span data-i18n="how.4">A cada rodada a ilha queima um pouco mais e empurra todo mundo para o mesmo lugar.</span></li>
+        </ol>
+      </div>
+      <img class="pitch-img" src="img/cartas.jpg" alt="Cartas gastas de facão, revólver, bandagem e cantil" loading="lazy">
+    </div>
+
+    <div class="trailer" id="trailer">
+      <div class="video" id="video">
+        <img src="img/hero-burnt.jpg" alt="" loading="lazy">
+        <span class="video-soon" data-i18n="trailer.soon">Trailer em breve</span>
+      </div>
+    </div>
+
+    <h2 class="bi-h2 center" data-i18n="cls.title">Os sobreviventes</h2>
+    <div class="classes">
+      <article class="cls" style="--c:#3aa898"><img src="img/medico.jpg" alt="" loading="lazy"><h3 data-i18n="cls.medico">Médico</h3><p data-i18n="cls.medico.p">Curas rendem mais e levam menos tempo. Sabe se um rastro de sangue é de gente ou de bicho.</p><p class="cost" data-i18n="cls.medico.c">Bate mais fraco com as armas.</p></article>
+      <article class="cls" style="--c:#b8402c"><img src="img/soldado.jpg" alt="" loading="lazy"><h3 data-i18n="cls.soldado">Soldado</h3><p data-i18n="cls.soldado.p">Mais dano com arma de fogo e recarrega na metade do tempo.</p><p class="cost" data-i18n="cls.soldado.c">Sente mais fome e sede.</p></article>
+      <article class="cls" style="--c:#d9a233"><img src="img/atleta.jpg" alt="" loading="lazy"><h3 data-i18n="cls.atleta">Corredora</h3><p data-i18n="cls.atleta.p">Mais tempo em cada busca, foge antes de todo mundo e aguenta melhor os animais.</p><p class="cost" data-i18n="cls.atleta.c">Começa com o bolso menor.</p></article>
+      <article class="cls" style="--c:#6a8a3a"><img src="img/mateiro.jpg" alt="" loading="lazy"><h3 data-i18n="cls.mateiro">Mateiro</h3><p data-i18n="cls.mateiro.p">Conhece o mato: sente menos fome e sede, e a comida rende mais.</p><p class="cost" data-i18n="cls.mateiro.c">Não é bom de tiro.</p></article>
+      <article class="cls" style="--c:#7f72a8"><img src="img/batedor.jpg" alt="" loading="lazy"><h3 data-i18n="cls.batedor">Batedor</h3><p data-i18n="cls.batedor.p">Enxerga mais do mapa e acha as pistas primeiro.</p><p class="cost" data-i18n="cls.batedor.c">Começa com menos vida.</p></article>
+    </div>
+
+    <h2 class="bi-h2 center" data-i18n="fauna.title">A ilha também caça</h2>
+    <div class="fauna">
+      <figure><img src="img/fauna-onca.jpg" alt="" loading="lazy"><figcaption data-i18n="fauna.onca">Onça</figcaption></figure>
+      <figure><img src="img/fauna-jararaca.jpg" alt="" loading="lazy"><figcaption data-i18n="fauna.jararaca">Jararaca</figcaption></figure>
+      <figure><img src="img/fauna-jacare.jpg" alt="" loading="lazy"><figcaption data-i18n="fauna.jacare">Jacaré</figcaption></figure>
+    </div>
+
+  </div>
+</section>
+
+<!-- APOIE -->
+<section class="support" id="apoie">
+  <div class="wrap support-in">
+    <div>
+      <p class="kicker" data-i18n="sup.kicker">Financiamento coletivo</p>
+      <h2 class="studio-h2" data-i18n="sup.title">Ajude o Burnt Island a sair da ilha</h2>
+      <p data-i18n="sup.p1">A campanha no Catarse começa em 15 de dezembro, às 19h. É no modelo tudo ou nada: o dinheiro só chega se a meta for batida. Ele paga o servidor online, a publicação na Steam e o tempo para terminar o jogo.</p>
+      <p data-i18n="sup.p2">Quem apoia leva o jogo, entra nos créditos e pode ganhar recompensas físicas, como estátuas impressas e numeradas.</p>
+      <a class="btn btn-orange" id="btn-catarse2" href="#" data-i18n="sup.btn">Ir para o Catarse</a>
+    </div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <p class="cd-label" id="cd-label" data-i18n="cd.before">A campanha começa em</p>
+      <div class="cd-grid">
+        <div><b id="cd-d">0</b><span data-i18n="cd.d">dias</span></div>
+        <div><b id="cd-h">0</b><span data-i18n="cd.h">horas</span></div>
+        <div><b id="cd-m">0</b><span data-i18n="cd.m">min</span></div>
+        <div><b id="cd-s">0</b><span data-i18n="cd.s">seg</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O ESTÚDIO -->
+<section class="about" id="estudio">
+  <div class="wrap about-in">
+    <div>
+      <p class="kicker dark" data-i18n="about.kicker">O estúdio</p>
+      <h2 class="studio-h2 dark" data-i18n="about.title">Pequeno no tamanho, grande na vontade</h2>
+      <p data-i18n="about.p1">A Nano Solo Games nasceu nas horas vagas, na cara e na coragem. Burnt Island é o jogo que eu sempre quis jogar: muita gente na mesma partida, ranqueada, aquela tensão de saber que só um sai vivo.</p>
+      <p data-i18n="about.p2">O plano é crescer e virar um estúdio que gera emprego para muita gente, de programadores a artistas.</p>
+    </div>
+    <aside class="ai-note">
+      <h3 data-i18n="ai.title">Sobre a arte do jogo</h3>
+      <p data-i18n="ai.p1">As artes atuais do Burnt Island foram geradas com inteligência artificial. Sem essa ferramenta o projeto não existiria: hoje a única renda vem das impressões 3D que eu faço, e ela ainda não cobre os custos do mês.</p>
+      <p data-i18n="ai.p2">Não queremos tirar o trabalho de ninguém. Se o jogo der certo, vamos contratar artistas para refazer as artes numa atualização futura.</p>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="img/logo-nanosolo.png" alt="Nano Solo Games" class="brand-logo foot-logo">
+    <nav class="social" id="social"></nav>
+    <p class="copy">© <span id="year">2026</span> Nano Solo Games. <span data-i18n="foot.made">Feito no Brasil.</span></p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

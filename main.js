@@ -19,7 +19,7 @@ const EN = {
   "hero.kicker": "Independent studio from Brazil",
   "hero.lead": "Games made by one person, with a lot of stubbornness and the wish to play together with a lot of people. The first one is on its way.",
   "hero.cta": "Meet Burnt Island",
-  "bi.tag": "In development", "bi.tagline": "ONLY ONE LEAVES",
+  "bi.tag": "In development",
   "bi.lead": "A card battle royale. Sixteen people are dropped on an island that is on fire. Only one leaves alive.",
   "bi.support": "Back it on Catarse", "bi.trailer": "Watch the trailer",
   "how.title": "Every match is a new island",
@@ -62,6 +62,7 @@ function applyLang() {
   document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
   document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+  const lg = document.getElementById("bi-logo"); lg.src = lg.dataset[lang];
   tick();
 }
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {

@@ -39,7 +39,7 @@ const EN = {
   "sup.kicker": "Crowdfunding", "sup.title": "Help Burnt Island get off the island",
   "sup.p1": "The Catarse campaign starts on December 15, 7 pm (Brasília time). It is all or nothing: the money only arrives if the goal is reached. It pays for the online server, the Steam release and the time to finish the game.",
   "sup.p2": "Backers get the game, a spot in the credits and can get physical rewards, like numbered 3D printed statues.",
-  "sup.btn": "Go to Catarse", "sup.monthly": "Support monthly on Apoia.se", "sup.p3": "Want to help every month? On Apoia.se you back the studio with a monthly amount, follow the devlog and join the closed tests.",
+  "sup.btn": "Go to Catarse", "sup.monthly": "Support us on Apoia.se", "sup.p3": "You can also support the studio on Apoia.se: follow the devlog and join the closed tests.",
   "cd.before": "The campaign starts in", "cd.live": "The campaign ends in", "cd.over": "The campaign has ended. Thank you!",
   "cd.d": "days", "cd.h": "hours", "cd.m": "min", "cd.s": "sec",
   "about.kicker": "The studio", "about.title": "Small in size, big in will",

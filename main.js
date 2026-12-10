@@ -4,7 +4,7 @@
 const LINKS = {
   catarse: "https://catarse.com.br/burntisland",          // página da campanha no Catarse
   trailer: "https://www.youtube.com/watch?v=A9dT4ZhSRIQ",          // link do trailer no YouTube (https://www.youtube.com/watch?v=...)
-  youtube: "",          // canal da Nano Solo Games
+  youtube: "https://www.youtube.com/@nanosologames",          // canal da Nano Solo Games
   instagram: "",
   tiktok: "",
   steam: "",

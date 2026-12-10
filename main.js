@@ -9,7 +9,7 @@ const LINKS = {
   tiktok: "",
   steam: "",
   apoiase: "https://apoia.se/nanosologames",   // apoio do público brasileiro (site em PT)
-  kofi: "",             // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
+  kofi: "https://ko-fi.com/nanosologames", // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
 };
 const CAMPAIGN_START = new Date("2026-12-15T19:00:00-03:00");
 const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");

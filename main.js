@@ -8,7 +8,8 @@ const LINKS = {
   instagram: "",
   tiktok: "",
   steam: "",
-  apoiase: "https://apoia.se/nanosologames",   // apoio mensal
+  apoiase: "https://apoia.se/nanosologames",   // apoio do público brasileiro (site em PT)
+  kofi: "",             // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
 };
 const CAMPAIGN_START = new Date("2026-12-15T19:00:00-03:00");
 const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");
@@ -64,6 +65,7 @@ function applyLang() {
   document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
   const lg = document.getElementById("bi-logo"); lg.src = lg.dataset[lang];
+  setupSupport();
   tick();
 }
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
@@ -72,8 +74,6 @@ document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click
 
 // ------------------------------------------------------------------ links
 function setupLinks() {
-  const ap = document.getElementById("btn-apoiase");
-  if (LINKS.apoiase) { ap.href = LINKS.apoiase; ap.target = "_blank"; ap.rel = "noopener"; } else ap.style.display = "none";
   for (const id of ["btn-catarse", "btn-catarse2"]) {
     const a = document.getElementById(id);
     if (LINKS.catarse) { a.href = LINKS.catarse; a.target = "_blank"; a.rel = "noopener"; }
@@ -84,9 +84,23 @@ function setupLinks() {
     document.getElementById("video").innerHTML =
       `<iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" title="Burnt Island trailer" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
   }
-  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se" };
+}
+
+// apoio contínuo: Apoia.se no site em português, Ko-fi no site em inglês (quando existir)
+function setupSupport() {
+  const useKofi = lang === "en" && LINKS.kofi;
+  const ap = document.getElementById("btn-apoiase");
+  const url = useKofi ? LINKS.kofi : LINKS.apoiase;
+  if (url) { ap.href = url; ap.target = "_blank"; ap.rel = "noopener"; ap.style.display = ""; } else ap.style.display = "none";
+  if (useKofi) {
+    ap.textContent = "Support us on Ko-fi";
+    document.querySelector('[data-i18n="sup.p3"]').textContent =
+      "You can also support the studio on Ko-fi: buy us a coffee or back the game monthly, follow the devlog and join the closed tests.";
+  }
+  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se", kofi: "Ko-fi" };
   const soc = document.getElementById("social");
-  for (const k of ["youtube", "instagram", "tiktok", "steam", "catarse", "apoiase"]) {
+  soc.innerHTML = "";
+  for (const k of ["youtube", "instagram", "tiktok", "steam", "catarse", useKofi ? "kofi" : "apoiase"]) {
     if (!LINKS[k]) continue;
     const a = document.createElement("a");
     a.href = LINKS[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = names[k];

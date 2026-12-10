@@ -37,10 +37,10 @@ const EN = {
   "cls.mateiro": "Woodsman", "cls.mateiro.p": "Knows the bush: less hunger and thirst, and food goes further.", "cls.mateiro.c": "Not a good shot.",
   "cls.batedor": "Scout", "cls.batedor.p": "Sees more of the map and finds the clues first.", "cls.batedor.c": "Starts with less health.",
   "fauna.title": "The island hunts too", "fauna.onca": "Jaguar", "fauna.jararaca": "Pit viper", "fauna.jacare": "Caiman",
-  "sup.kicker": "Crowdfunding", "sup.title": "Help Burnt Island get off the island",
-  "sup.p1": "The Catarse campaign starts on December 15, 7 pm (Brasília time). It is all or nothing: the money only arrives if the goal is reached. It pays for the online server, the Steam release and the time to finish the game.",
+  "sup.kicker": "Support the project", "sup.q1": "Want to play?", "sup.c1t": "Get the game on Catarse", "sup.q2": "Want to help right now?", "sup.c2t": "Back us on Apoia.se", "sup.title": "Help Burnt Island get off the island",
+  "sup.p1": "The game is not on sale yet. The Catarse campaign starts on December 15, 7 pm (Brasília time), and backers get the game, a spot in the credits and can get physical rewards, like numbered 3D printed statues. It is all or nothing: the money only arrives if the goal is reached.",
   "sup.p2": "Backers get the game, a spot in the credits and can get physical rewards, like numbered 3D printed statues.",
-  "sup.btn": "Go to Catarse", "sup.monthly": "Support us on Apoia.se", "sup.p3": "You can also support the studio on Apoia.se: follow the devlog and join the closed tests.",
+  "sup.btn": "Go to Catarse", "sup.monthly": "Support us on Apoia.se", "sup.p3": "No need to wait for the campaign. On Apoia.se you can help the studio right now, follow the behind-the-scenes devlog and join the closed tests of new versions.",
   "cd.before": "The campaign starts in", "cd.live": "The campaign ends in", "cd.over": "The campaign has ended. Thank you!",
   "cd.d": "days", "cd.h": "hours", "cd.m": "min", "cd.s": "sec",
   "about.kicker": "The studio", "about.title": "Small in size, big in will",
@@ -94,8 +94,9 @@ function setupSupport() {
   if (url) { ap.href = url; ap.target = "_blank"; ap.rel = "noopener"; ap.style.display = ""; } else ap.style.display = "none";
   if (useKofi) {
     ap.textContent = "Support us on Ko-fi";
+    document.querySelector('[data-i18n="sup.c2t"]').textContent = "Back us on Ko-fi";
     document.querySelector('[data-i18n="sup.p3"]').textContent =
-      "You can also support the studio on Ko-fi: buy us a coffee or back the game monthly, follow the devlog and join the closed tests.";
+      "No need to wait for the campaign. On Ko-fi you can help the studio right now, follow the behind-the-scenes devlog and join the closed tests of new versions.";
   }
   const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se", kofi: "Ko-fi" };
   const soc = document.getElementById("social");

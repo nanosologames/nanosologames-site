@@ -5,8 +5,8 @@ const LINKS = {
   catarse: "https://catarse.com.br/burntisland",          // página da campanha no Catarse
   trailer: "https://www.youtube.com/watch?v=A9dT4ZhSRIQ",          // link do trailer no YouTube (https://www.youtube.com/watch?v=...)
   youtube: "https://www.youtube.com/@nanosologames",          // canal da Nano Solo Games
-  instagram: "",
-  tiktok: "",
+  instagram: "https://www.instagram.com/nanosologames/",
+  tiktok: "https://www.tiktok.com/@nanosologames",
   steam: "",
   apoiase: "https://apoia.se/nanosologames",   // apoio do público brasileiro (site em PT)
   kofi: "https://ko-fi.com/nanosologames", // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
@@ -99,10 +99,10 @@ function setupSupport() {
     document.querySelector('[data-i18n="sup.p3"]').textContent =
       "No need to wait for the campaign. On Ko-fi you can help the studio right now, follow the behind-the-scenes devlog and join the closed tests of new versions.";
   }
-  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se", kofi: "Ko-fi" };
+  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", x: "X", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se", kofi: "Ko-fi" };
   const soc = document.getElementById("social");
   soc.innerHTML = "";
-  for (const k of ["youtube", "instagram", "tiktok", "steam", "catarse", useKofi ? "kofi" : "apoiase"]) {
+  for (const k of ["youtube", "instagram", "tiktok", "x", "steam", "catarse", useKofi ? "kofi" : "apoiase"]) {
     if (!LINKS[k]) continue;
     const a = document.createElement("a");
     a.href = LINKS[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = names[k];

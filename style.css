@@ -100,7 +100,9 @@ a { color: inherit; }
 .support-in { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; position: relative; }
 .studio-h2 { font-weight: 900; font-size: clamp(32px, 4.4vw, 50px); line-height: 1.02; letter-spacing: -.02em; margin: 0 0 22px; }
 .support p { font-size: 16.5px; max-width: 560px; }
-.support .btn { margin-top: 14px; }
+.sup-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; }
+.btn-white { background: var(--white); color: var(--blue); box-shadow: 0 6px 0 #c9d1ee; }
+.btn-white:hover { box-shadow: 0 8px 0 #c9d1ee; }
 .countdown { background: var(--white); color: var(--blue); border-radius: 10px; padding: 30px 26px; box-shadow: 12px 12px 0 var(--orange); }
 .cd-label { margin: 0 0 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 13px; color: var(--orange); }
 .cd-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center; }

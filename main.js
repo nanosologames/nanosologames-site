@@ -8,6 +8,7 @@ const LINKS = {
   instagram: "",
   tiktok: "",
   steam: "",
+  apoiase: "https://apoia.se/nanosologames",   // apoio mensal
 };
 const CAMPAIGN_START = new Date("2026-12-15T19:00:00-03:00");
 const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");
@@ -38,7 +39,7 @@ const EN = {
   "sup.kicker": "Crowdfunding", "sup.title": "Help Burnt Island get off the island",
   "sup.p1": "The Catarse campaign starts on December 15, 7 pm (Brasília time). It is all or nothing: the money only arrives if the goal is reached. It pays for the online server, the Steam release and the time to finish the game.",
   "sup.p2": "Backers get the game, a spot in the credits and can get physical rewards, like numbered 3D printed statues.",
-  "sup.btn": "Go to Catarse",
+  "sup.btn": "Go to Catarse", "sup.monthly": "Support monthly on Apoia.se", "sup.p3": "Want to help every month? On Apoia.se you back the studio with a monthly amount, follow the devlog and join the closed tests.",
   "cd.before": "The campaign starts in", "cd.live": "The campaign ends in", "cd.over": "The campaign has ended. Thank you!",
   "cd.d": "days", "cd.h": "hours", "cd.m": "min", "cd.s": "sec",
   "about.kicker": "The studio", "about.title": "Small in size, big in will",
@@ -71,6 +72,8 @@ document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click
 
 // ------------------------------------------------------------------ links
 function setupLinks() {
+  const ap = document.getElementById("btn-apoiase");
+  if (LINKS.apoiase) { ap.href = LINKS.apoiase; ap.target = "_blank"; ap.rel = "noopener"; } else ap.style.display = "none";
   for (const id of ["btn-catarse", "btn-catarse2"]) {
     const a = document.getElementById(id);
     if (LINKS.catarse) { a.href = LINKS.catarse; a.target = "_blank"; a.rel = "noopener"; }
@@ -81,9 +84,9 @@ function setupLinks() {
     document.getElementById("video").innerHTML =
       `<iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" title="Burnt Island trailer" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
   }
-  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse" };
+  const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se" };
   const soc = document.getElementById("social");
-  for (const k of ["youtube", "instagram", "tiktok", "steam", "catarse"]) {
+  for (const k of ["youtube", "instagram", "tiktok", "steam", "catarse", "apoiase"]) {
     if (!LINKS[k]) continue;
     const a = document.createElement("a");
     a.href = LINKS[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = names[k];

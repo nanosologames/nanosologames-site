@@ -74,7 +74,7 @@
 
 .g-combo-ex { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; background: var(--ink-2); border: 1px solid rgba(246,140,18,.35); border-radius: 8px; padding: 22px; max-width: 940px; }
 .g-combo-ex > img { width: 92px; height: 92px; object-fit: cover; object-position: top; border-radius: 6px; border: 2px solid #b8402c; }
-.g-combo-ex .g-combo-item { object-fit: contain; border: 0; filter: drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
+.g-combo-ex .g-combo-item { height: 78px; width: auto; max-width: 170px; object-fit: contain; border: 0; border-radius: 0; filter: drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
 .g-plus { font-family: "Anton", sans-serif; font-size: 34px; color: var(--orange); }
 .g-combo-ex p { flex: 1 1 320px; margin: 0; font-size: 15.5px; }
 .g-combo-ex b { color: var(--cream); }

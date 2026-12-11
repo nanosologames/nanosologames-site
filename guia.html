@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia da ilha | Burnt Island</title>
+<meta name="description" content="Como Burnt Island funciona por dentro: sobreviventes, itens, bichos, barulho, rastros, luta, fogo e as notas de cada atualização.">
+<meta property="og:title" content="Guia da ilha | Burnt Island">
+<meta property="og:description" content="Sobreviventes, itens, bichos e as regras da ilha, com os números do jogo.">
+<meta property="og:image" content="https://nanosologames.github.io/nanosologames-site/img/og.jpg">
+<meta property="og:url" content="https://nanosologames.github.io/nanosologames-site/guia.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guia.css">
+</head>
+<body class="guia">
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Nano Solo Games">
+    <img src="img/logo-nanosolo.png" alt="Nano Solo Games" class="brand-logo">
+  </a>
+  <nav class="nav-links">
+    <a href="index.html" data-i18n="g.nav.home">Início</a>
+    <a href="#sobreviventes" data-i18n="g.nav.cls">Sobreviventes</a>
+    <a href="#itens" data-i18n="g.nav.items">Itens</a>
+    <a href="#bichos" data-i18n="g.nav.fauna">Bichos</a>
+    <a href="#atualizacoes" data-i18n="g.nav.patch">Atualizações</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button>
+  </div>
+</header>
+
+<main>
+
+<section class="g-hero">
+  <div class="wrap">
+    <a class="g-back" href="index.html" data-i18n="g.back">← Voltar para o início</a>
+    <img class="g-logo" id="bi-logo" src="img/logo-burnt-pt.png" data-pt="img/logo-burnt-pt.png" data-en="img/logo-burnt-en.png" alt="Burnt Island">
+    <h1 class="bi-h2" data-i18n="g.title">Guia da ilha</h1>
+    <p class="g-lead" data-i18n="g.lead">Tudo o que acontece dentro de uma partida, com os números do jogo. Para quem quer entender a ilha a fundo antes de pisar nela.</p>
+    <nav class="g-toc">
+      <a href="#partida" data-i18n="g.toc.1">A partida</a>
+      <a href="#sobreviventes" data-i18n="g.toc.2">Sobreviventes</a>
+      <a href="#corpo" data-i18n="g.toc.3">Vida, fome e sede</a>
+      <a href="#itens" data-i18n="g.toc.4">Itens</a>
+      <a href="#bichos" data-i18n="g.toc.5">Bichos</a>
+      <a href="#rastros" data-i18n="g.toc.6">Barulho e rastros</a>
+      <a href="#luta" data-i18n="g.toc.7">A luta</a>
+      <a href="#combos" data-i18n="g.toc.8">Combos</a>
+      <a href="#atualizacoes" data-i18n="g.toc.9">Atualizações</a>
+    </nav>
+  </div>
+</section>
+
+<div class="g-body">
+<div class="wrap">
+
+<!-- A PARTIDA -->
+<section class="g-sec" id="partida">
+  <h2 class="bi-h2" data-i18n="p.title">A partida</h2>
+  <p class="g-intro" data-i18n="p.intro">Dezesseis pessoas são largadas de barco numa ilha que está pegando fogo. Cada rodada tem uma busca e uma viagem. Ganha quem for o último vivo.</p>
+  <div class="g-facts">
+    <div><b>16</b><span data-i18n="p.f1">participantes por partida</span></div>
+    <div><b>60 s</b><span data-i18n="p.f2">de busca em cada lugar</span></div>
+    <div><b>20 s</b><span data-i18n="p.f3">para escolher o próximo lugar</span></div>
+    <div><b>100</b><span data-i18n="p.f4">de vida no começo</span></div>
+  </div>
+  <ol class="steps g-steps">
+    <li><b data-i18n="p.1t">A descida.</b> <span data-i18n="p.1">Todo mundo escolhe onde descer no mapa ao mesmo tempo. Lugares com mais itens atraem mais gente.</span></li>
+    <li><b data-i18n="p.2t">A busca.</b> <span data-i18n="p.2">Segure Vasculhar e as cartas do chão aparecem uma a uma. Cada segundo procurando faz barulho. Você pode pegar, largar, recarregar, comer e se curar, e tudo gasta tempo.</span></li>
+    <li><b data-i18n="p.3t">Esconder-se.</b> <span data-i18n="p.3">Escondido, você não procura mais, mas quem chegar não te vê. Se alguém entrar no seu lugar, você ataca primeiro.</span></li>
+    <li><b data-i18n="p.4t">A viagem.</b> <span data-i18n="p.4">No fim da busca você escolhe para onde ir entre os lugares próximos que ainda não queimaram. Ao sair, às vezes você deixa pistas para trás.</span></li>
+    <li><b data-i18n="p.5t">O fogo.</b> <span data-i18n="p.5">A cada 5 rodadas uma nova parte da ilha queima, em 4 ondas, até sobrar um só lugar. Uma rodada antes, a fumaça avisa. Quem fica num lugar queimando tem 4 segundos para sair antes de tomar dano pesado. Quando restam 3 ou menos vivos, o fogo avança a cada 2 rodadas.</span></li>
+  </ol>
+</section>
+
+<!-- SOBREVIVENTES -->
+<section class="g-sec" id="sobreviventes">
+  <h2 class="bi-h2" data-i18n="c.title">Sobreviventes</h2>
+  <p class="g-intro" data-i18n="c.intro">Cada sobrevivente tem uma vantagem e um preço. Não existe classe melhor: existe a que combina com o seu jeito de jogar.</p>
+  <div class="g-cls">
+    <article style="--c:#3aa898"><img src="img/medico.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.medico">Médico</h3>
+      <ul><li data-i18n="c.med.1">Curas recuperam 50% a mais</li><li data-i18n="c.med.2">Se cura em 40% menos tempo</li><li data-i18n="c.med.3">Sabe se um rastro de sangue é de gente ou de bicho</li></ul>
+      <p class="g-cost" data-i18n="c.med.c">10% menos dano com armas</p></div></article>
+    <article style="--c:#b8402c"><img src="img/soldado.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.soldado">Soldado</h3>
+      <ul><li data-i18n="c.sol.1">15% mais dano com arma de fogo</li><li data-i18n="c.sol.2">Recarrega na metade do tempo</li></ul>
+      <p class="g-cost" data-i18n="c.sol.c">Sente 30% mais sede</p></div></article>
+    <article style="--c:#d9a233"><img src="img/atleta.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.atleta">Corredora</h3>
+      <ul><li data-i18n="c.atl.1">8 segundos a mais em cada busca</li><li data-i18n="c.atl.2">Pode fugir da luta 1 turno antes</li><li data-i18n="c.atl.3">Leva 30% menos dano de bichos</li></ul>
+      <p class="g-cost" data-i18n="c.atl.c">Começa com 1 espaço a menos no bolso</p></div></article>
+    <article style="--c:#6a8a3a"><img src="img/mateiro.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.mateiro">Mateiro</h3>
+      <ul><li data-i18n="c.mat.1">Sente 40% menos fome e sede</li><li data-i18n="c.mat.2">Comida e água rendem 50% a mais</li></ul>
+      <p class="g-cost" data-i18n="c.mat.c">10% menos dano com arma de fogo</p></div></article>
+    <article style="--c:#7f72a8"><img src="img/batedor.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.batedor">Batedor</h3>
+      <ul><li data-i18n="c.bat.1">Revela mais névoa no mapa</li><li data-i18n="c.bat.2">Acha as pistas primeiro ao vasculhar</li><li data-i18n="c.bat.3">Sabe se o sangue é de gente ou de bicho</li></ul>
+      <p class="g-cost" data-i18n="c.bat.c">Começa com 15 de vida a menos</p></div></article>
+  </div>
+</section>
+
+<!-- CORPO -->
+<section class="g-sec" id="corpo">
+  <h2 class="bi-h2" data-i18n="v.title">Vida, fome e sede</h2>
+  <div class="g-stats">
+    <article><img src="img/guia/ico-vida.png" alt=""><div><h3 data-i18n="v.hp">Vida</h3><p data-i18n="v.hp.p">Começa em 100. Bandagem e kit médico recuperam. Sangrando, você perde 5 de vida a cada rodada e a cada turno de luta, até parar o sangue.</p></div></article>
+    <article><img src="img/guia/ico-fome.png" alt=""><div><h3 data-i18n="v.food">Comida</h3><p data-i18n="v.food.p">Começa em 100 e cai 9 por rodada, aos poucos, durante a busca. Um enlatado devolve 40.</p></div></article>
+    <article><img src="img/guia/ico-sede.png" alt=""><div><h3 data-i18n="v.water">Água</h3><p data-i18n="v.water.p">Começa em 100 e cai 12 por rodada, mais rápido que a comida. Uma garrafa devolve 40.</p></div></article>
+  </div>
+  <div class="g-rules">
+    <p><b data-i18n="v.r1t">Abaixo de 30:</b> <span data-i18n="v.r1">a barra pisca, você recebe um aviso e passa a dar 25% menos dano na luta.</span></p>
+    <p><b data-i18n="v.r2t">Barra zerada:</b> <span data-i18n="v.r2">você perde 2 de vida a cada 4 segundos. Com comida e água zeradas, o dobro. Dá tempo de achar algo, mas não dá para ignorar.</span></p>
+    <p><b data-i18n="v.r3t">Veneno:</b> <span data-i18n="v.r3">a picada de cobra, aranha ou escorpião tira vida aos poucos por um tempo. O antídoto corta na hora.</span></p>
+  </div>
+</section>
+
+<!-- ITENS -->
+<section class="g-sec" id="itens">
+  <h2 class="bi-h2" data-i18n="i.title">Itens</h2>
+  <p class="g-intro" data-i18n="i.intro">Tudo o que você acha na ilha é uma carta. O bolso tem 5 espaços; itens grandes ocupam 2. Armas podem aparecer avariadas: 30% menos dano.</p>
+
+  <h3 class="g-cat" data-i18n="i.cat.gun">Armas de fogo</h3>
+  <div class="g-items">
+    <article><img src="img/guia/pistola.png" alt="" loading="lazy"><div><h4 data-i18n="it.pistola">Pistola</h4><p class="g-tags"><span data-i18n="t.dmg28">28 de dano</span><span data-i18n="t.mag3">3 no pente</span><span class="ammo red" data-i18n="t.red">munição vermelha</span></p><p data-i18n="it.pistola.p">Faz sangrar. Aceita silenciador.</p></div></article>
+    <article><img src="img/guia/rifle.png" alt="" loading="lazy"><div><h4 data-i18n="it.rifle">Rifle</h4><p class="g-tags"><span data-i18n="t.dmg42">42 de dano</span><span data-i18n="t.mag2">2 no pente</span><span class="ammo blue" data-i18n="t.blue">munição azul</span><span data-i18n="t.size2">2 espaços</span></p><p data-i18n="it.rifle.p">O tiro mais forte da ilha. Faz sangrar, e o estampido espanta até a onça.</p></div></article>
+    <article><img src="img/guia/m9.png" alt="" loading="lazy"><div><h4 data-i18n="it.m9">Munição 9mm</h4><p class="g-tags"><span data-i18n="t.b13">1 a 3 balas</span></p><p data-i18n="it.m9.p">Vermelha. Serve na pistola.</p></div></article>
+    <article><img src="img/guia/m762.png" alt="" loading="lazy"><div><h4 data-i18n="it.m762">Munição 7.62</h4><p class="g-tags"><span data-i18n="t.b12">1 a 2 balas</span></p><p data-i18n="it.m762.p">Azul. Serve no rifle.</p></div></article>
+    <article><img src="img/guia/silenciador.png" alt="" loading="lazy"><div><h4 data-i18n="it.sil">Silenciador</h4><p class="g-tags"><span data-i18n="t.minus4">−4 de dano</span></p><p data-i18n="it.sil.p">Encaixa na pistola. O tiro não faz barulho e não espanta os bichos.</p></div></article>
+  </div>
+
+  <h3 class="g-cat" data-i18n="i.cat.melee">Corpo a corpo e arremesso</h3>
+  <div class="g-items">
+    <article><img src="img/guia/faca.png" alt="" loading="lazy"><div><h4 data-i18n="it.faca">Faca</h4><p class="g-tags"><span data-i18n="t.dmg12">12 de dano</span><span data-i18n="t.use3">3 usos</span></p><p data-i18n="it.faca.p">Faz sangrar e atravessa o colete. Pode ser envenenada.</p></div></article>
+    <article><img src="img/guia/facao.png" alt="" loading="lazy"><div><h4 data-i18n="it.facao">Facão</h4><p class="g-tags"><span data-i18n="t.dmg17">17 de dano</span><span data-i18n="t.use3">3 usos</span><span data-i18n="t.size2">2 espaços</span></p><p data-i18n="it.facao.p">Faz sangrar e atravessa o colete. Pode ser envenenado.</p></div></article>
+    <article><img src="img/guia/taco.png" alt="" loading="lazy"><div><h4 data-i18n="it.taco">Taco</h4><p class="g-tags"><span data-i18n="t.dmg11">11 de dano</span><span data-i18n="t.use5">5 usos</span><span data-i18n="t.size2">2 espaços</span></p><p data-i18n="it.taco.p">Não faz sangrar, mas aguenta mais pancada que as lâminas.</p></div></article>
+    <article><img src="img/guia/granada.png" alt="" loading="lazy"><div><h4 data-i18n="it.granada">Granada</h4><p class="g-tags"><span data-i18n="t.dmg30">30 de dano</span><span data-i18n="t.once">uso único</span></p><p data-i18n="it.granada.p">Faz sangrar. Use quando quiser, na luta.</p></div></article>
+  </div>
+  <p class="g-note" data-i18n="i.fists">Sem arma nenhuma, sobram os punhos: 5 de dano.</p>
+
+  <h3 class="g-cat" data-i18n="i.cat.med">Cura, comida e água</h3>
+  <div class="g-items">
+    <article><img src="img/guia/bandagem.png" alt="" loading="lazy"><div><h4 data-i18n="it.bandagem">Bandagem</h4><p class="g-tags"><span data-i18n="t.hp10">+10 de vida</span><span data-i18n="t.s4">4 s</span></p><p data-i18n="it.bandagem.p">Para o sangramento.</p></div></article>
+    <article><img src="img/guia/kit.png" alt="" loading="lazy"><div><h4 data-i18n="it.kit">Kit médico</h4><p class="g-tags"><span data-i18n="t.hp40">+40 de vida</span><span data-i18n="t.s6">6 s</span><span data-i18n="t.size2">2 espaços</span></p><p data-i18n="it.kit.p">Para o sangramento.</p></div></article>
+    <article><img src="img/guia/antidoto.png" alt="" loading="lazy"><div><h4 data-i18n="it.antidoto">Antídoto</h4><p class="g-tags"><span data-i18n="t.s4">4 s</span></p><p data-i18n="it.antidoto.p">Cura o veneno na hora.</p></div></article>
+    <article><img src="img/guia/agua.png" alt="" loading="lazy"><div><h4 data-i18n="it.agua">Água</h4><p class="g-tags"><span data-i18n="t.w40">+40 de água</span><span data-i18n="t.s3">3 s</span></p><p data-i18n="it.agua.p">Bebe na busca ou entre um turno e outro.</p></div></article>
+    <article><img src="img/guia/comida.png" alt="" loading="lazy"><div><h4 data-i18n="it.comida">Enlatado</h4><p class="g-tags"><span data-i18n="t.f40">+40 de comida</span><span data-i18n="t.s3">3 s</span></p><p data-i18n="it.comida.p">A lata vazia fica no chão e pode virar pista.</p></div></article>
+  </div>
+
+  <h3 class="g-cat" data-i18n="i.cat.gear">Proteção e mochilas</h3>
+  <div class="g-items">
+    <article><img src="img/guia/colete.png" alt="" loading="lazy"><div><h4 data-i18n="it.colete">Colete</h4><p class="g-tags"><span data-i18n="t.vest">−30% de dano</span><span data-i18n="t.use3">3 usos</span></p><p data-i18n="it.colete.p">Segura tiro e pancada. Lâmina atravessa.</p></div></article>
+    <article><img src="img/guia/mochilaM.png" alt="" loading="lazy"><div><h4 data-i18n="it.mochilaM">Mochila média</h4><p class="g-tags"><span data-i18n="t.cap8">8 espaços</span></p><p data-i18n="it.mochila.p">Troca o bolso por mais espaço.</p></div></article>
+    <article><img src="img/guia/mochilaG.png" alt="" loading="lazy"><div><h4 data-i18n="it.mochilaG">Mochila grande</h4><p class="g-tags"><span data-i18n="t.cap12">12 espaços</span></p><p data-i18n="it.mochila.p">Troca o bolso por mais espaço.</p></div></article>
+    <article><img src="img/guia/caixa.png" alt="" loading="lazy"><div><h4 data-i18n="it.caixa">Caixa trancada</h4><p class="g-tags"><span data-i18n="t.force">forçar: 3 s</span></p><p data-i18n="it.caixa.p">Tem 1 ou 2 itens dentro. Forçar faz muito barulho.</p></div></article>
+    <article><img src="img/guia/barulho.png" alt="" loading="lazy"><div><h4 data-i18n="it.barulho">Barulho</h4><p class="g-tags"><span data-i18n="t.listen">ouvir: 2 s</span></p><p data-i18n="it.barulho.p">Algo se mexeu ali perto. Pode ser um esconderijo com itens, ou pode ser um bicho.</p></div></article>
+  </div>
+
+  <h3 class="g-cat" data-i18n="i.cat.trophy">Troféus dos bichos</h3>
+  <p class="g-note" data-i18n="i.trophy">Quem mata um bicho grande pode levar uma parte dele. Cada troféu dá um tipo de vantagem enquanto estiver na sua mochila.</p>
+  <div class="g-items">
+    <article><img src="img/guia/dente.png" alt="" loading="lazy"><div><h4 data-i18n="it.dente">Dente da onça</h4><p class="g-tags"><span data-i18n="t.dente">+10% de dano contra gente</span></p><p data-i18n="it.dente.p">A coragem de quem derrubou o chefão da ilha.</p></div></article>
+    <article><img src="img/guia/couro.png" alt="" loading="lazy"><div><h4 data-i18n="it.couro">Couro de jacaré</h4><p class="g-tags"><span data-i18n="t.couro">leva 10% menos dano</span></p><p data-i18n="it.couro.p">Soma com o colete.</p></div></article>
+    <article><img src="img/guia/pele.png" alt="" loading="lazy"><div><h4 data-i18n="it.pele">Pele de sucuri</h4><p class="g-tags"><span data-i18n="t.pele">fome 25% mais devagar</span></p><p data-i18n="it.pele.p">Sangue frio: a cobra passa semanas sem comer. A sede continua igual.</p></div></article>
+    <article><img src="img/guia/veneno.png" alt="" loading="lazy"><div><h4 data-i18n="it.veneno">Veneno de jararaca</h4><p class="g-tags"><span data-i18n="t.veneno">3 golpes envenenados</span></p><p data-i18n="it.veneno.p">Passe na faca ou no facão: os próximos 3 golpes envenenam o alvo.</p></div></article>
+  </div>
+</section>
+
+<!-- BICHOS -->
+<section class="g-sec" id="bichos">
+  <h2 class="bi-h2" data-i18n="b.title">Bichos</h2>
+  <p class="g-intro" data-i18n="b.intro">Os bichos não vêm do nada: eles ouvem. Com o seu barulho em médio ou alto, a mata pode mandar alguém. Um tiro sem silenciador espanta os bichos do lugar por uma rodada.</p>
+  <div class="g-fauna">
+    <article><img src="img/guia/animal-onca.jpg" alt="" loading="lazy"><div><h3 data-i18n="b.onca">Onça-pintada</h3><p class="g-where" data-i18n="b.onca.w">Floresta, árvore, mirante, base e casa</p><p data-i18n="b.onca.p">O chefão da ilha. Chega em silêncio: quando a mata cala de repente, sobra pouco tempo para sair antes do fim da busca. Faz sangrar. Deixa o Dente da onça.</p></div></article>
+    <article><img src="img/guia/animal-jacare.jpg" alt="" loading="lazy"><div><h3 data-i18n="b.jacare">Jacaré</h3><p class="g-where" data-i18n="b.jacare.w">Pântano e naufrágio</p><p data-i18n="b.jacare.p">O couro grosso segura 30% do dano de bala. Lento, nunca foge da luta. A mordida faz sangrar. Deixa o Couro de jacaré.</p></div></article>
+    <article><img src="img/guia/animal-sucuri.jpg" alt="" loading="lazy"><div><h3 data-i18n="b.sucuri">Sucuri</h3><p class="g-where" data-i18n="b.sucuri.w">Pântano e naufrágio</p><p data-i18n="b.sucuri.p">O bote mais forte entre os bichos. Não faz sangrar, mas aperta até quebrar. Nunca foge. Deixa a Pele de sucuri.</p></div></article>
+    <article><img src="img/guia/animal-jararaca.jpg" alt="" loading="lazy"><div><h3 data-i18n="b.jararaca">Jararaca</h3><p class="g-where" data-i18n="b.jararaca.w">Construções, mata e lugares fechados</p><p data-i18n="b.jararaca.p">Pouca vida, mas a picada envenena. Quem mata pode tirar o veneno dela.</p></div></article>
+    <article><img src="img/guia/animal-queixada.jpg" alt="" loading="lazy"><div><h3 data-i18n="b.queixada">Javalis</h3><p class="g-where" data-i18n="b.queixada.w">Floresta, vilarejo, farol, capela e heliponto</p><p data-i18n="b.queixada.p">Vêm em bando. Cada investida machuca pouco, mas eles aguentam apanhar.</p></div></article>
+    <article><img src="img/guia/animal-armadeira.jpg" alt="" loading="lazy"><div><h3 data-i18n="b.armadeira">Aranha e escorpião</h3><p class="g-where" data-i18n="b.armadeira.w">Escondidos no meio das coisas</p><p data-i18n="b.armadeira.p">Não lutam: picam a mão de quem vasculha. Dano na hora e um veneno curto.</p></div></article>
+  </div>
+</section>
+
+<!-- RASTROS -->
+<section class="g-sec" id="rastros">
+  <h2 class="bi-h2" data-i18n="r.title">Barulho, pistas e rastros</h2>
+  <div class="g-two">
+    <div>
+      <h3 class="g-cat" data-i18n="r.noise">O barulho</h3>
+      <p data-i18n="r.noise.p">A barra de barulho sobe enquanto você vasculha, força caixas e atira. Em baixo, ninguém te ouve. Em médio, bichos podem vir. Em alto, outros jogadores por perto também. Quem vem atrás do seu barulho demora alguns segundos para chegar, e esse é o tempo que você tem para decidir: lutar, se esconder ou sair.</p>
+      <h3 class="g-cat" data-i18n="r.clues">As pistas</h3>
+      <p data-i18n="r.clues.p">Quem sai de um lugar às vezes deixa algo para trás: pegada, cápsula de bala, lata vazia, caixa aberta ou sangue de quem está ferido. A pista diz para que lado a pessoa foi e se é fresca. Pistas somem depois de 2 rodadas.</p>
+    </div>
+    <div>
+      <h3 class="g-cat" data-i18n="r.track">Rastrear</h3>
+      <p data-i18n="r.track.p">Leve a pista na mochila até o lugar para onde ela aponta e segure Rastrear. Leva uns 6 segundos e gasta a busca em dobro. Se quem deixou o rastro ainda estiver ali, você o encontra e ataca primeiro. Se ele estiver escondido, quem ataca primeiro é ele.</p>
+      <h3 class="g-cat" data-i18n="r.hunt">Caçar bichos</h3>
+      <p data-i18n="r.hunt.p">Onça, sucuri e jacaré andam pela região deles. Quando mudam de lugar, às vezes deixam rastro. Seguindo o rastro, você chega sem ser visto e dá o primeiro golpe. Mas o bicho pode já ter ido embora: muitas vezes é preciso seguir 2 ou 3 rastros. Morto, o bicho some por 2 rodadas e a ilha inteira fica sabendo.</p>
+    </div>
+  </div>
+  <div class="g-clues">
+    <figure><img src="img/guia/pegada.jpg" alt="" loading="lazy"><figcaption data-i18n="r.c1">Pegada</figcaption></figure>
+    <figure><img src="img/guia/pistaSangue.jpg" alt="" loading="lazy"><figcaption data-i18n="r.c2">Rastro de sangue</figcaption></figure>
+    <figure><img src="img/guia/rastroOnca.jpg" alt="" loading="lazy"><figcaption data-i18n="r.c3">Pegada de onça</figcaption></figure>
+    <figure><img src="img/guia/rastroSucuri.jpg" alt="" loading="lazy"><figcaption data-i18n="r.c4">Rastro de sucuri</figcaption></figure>
+    <figure><img src="img/guia/rastroJacare.jpg" alt="" loading="lazy"><figcaption data-i18n="r.c5">Rastro de jacaré</figcaption></figure>
+  </div>
+</section>
+
+<!-- LUTA -->
+<section class="g-sec" id="luta">
+  <h2 class="bi-h2" data-i18n="l.title">A luta</h2>
+  <div class="g-rules">
+    <p><b data-i18n="l.1t">Turnos.</b> <span data-i18n="l.1">Cada lado age na sua vez. Você escolhe a arma e, entre um turno e outro, pode se curar, comer ou recarregar, se tiver tempo.</span></p>
+    <p><b data-i18n="l.2t">Quem começa.</b> <span data-i18n="l.2">Emboscar ou encontrar alguém pelo rastro dá o primeiro golpe, com 50% a mais de dano.</span></p>
+    <p><b data-i18n="l.3t">Fugir.</b> <span data-i18n="l.3">A partir do terceiro turno dá para fugir para um lugar vizinho. Quem foge deixa um rastro de sangue no caminho.</span></p>
+    <p><b data-i18n="l.4t">Sangramento.</b> <span data-i18n="l.4">Bala, lâmina, granada e algumas mordidas fazem sangrar: 5 de vida por turno até uma bandagem ou kit parar.</span></p>
+    <p><b data-i18n="l.5t">O que sobra.</b> <span data-i18n="l.5">Quem cai larga tudo no chão. O vencedor tem um tempo para pegar o que quiser antes de seguir.</span></p>
+  </div>
+</section>
+
+<!-- COMBOS -->
+<section class="g-sec g-combo" id="combos">
+  <h2 class="bi-h2" data-i18n="k.title">Combos</h2>
+  <p class="g-intro" data-i18n="k.intro">O ponto fraco de um sobrevivente pode ser coberto por um item, e o ponto forte pode ser levado mais longe. Descobrir as melhores combinações faz parte do jogo.</p>
+  <div class="g-combo-ex">
+    <img src="img/soldado.jpg" alt="" loading="lazy">
+    <span class="g-plus">+</span>
+    <img class="g-combo-item" src="img/guia/couro.png" alt="" loading="lazy">
+    <span class="g-plus">+</span>
+    <img class="g-combo-item" src="img/guia/colete.png" alt="" loading="lazy">
+    <p data-i18n="k.ex"><b>Um exemplo:</b> o Soldado já ganha as trocas de tiro. Com o Couro de jacaré e o colete, ele também aguenta muito mais pancada e vira uma muralha. O preço continua lá: ele sente mais sede, então a água vira prioridade.</p>
+  </div>
+  <p class="g-note" data-i18n="k.more">Esse é só um. Os outros, a ilha deixa para vocês descobrirem.</p>
+</section>
+
+<!-- ATUALIZAÇÕES -->
+<section class="g-sec" id="atualizacoes">
+  <h2 class="bi-h2" data-i18n="u.title">Notas de atualização</h2>
+  <article class="g-patch">
+    <header><h3 data-i18n="u.1.title">A ilha está viva</h3><time datetime="2026-12-10" data-i18n="u.1.date">10 de dezembro de 2026</time></header>
+    <h4 data-i18n="u.1.h1">Bichos</h4>
+    <ul>
+      <li data-i18n="u.1.a">Onça, sucuri e jacaré agora andam pela região deles e às vezes deixam rastro. Dá para caçar seguindo os rastros.</li>
+      <li data-i18n="u.1.b">Bicho morto some por 2 rodadas, e a ilha inteira fica sabendo.</li>
+      <li data-i18n="u.1.c">Com o barulho baixo, os bichos não vêm mais atrás de você.</li>
+    </ul>
+    <h4 data-i18n="u.1.h2">Troféus</h4>
+    <ul>
+      <li data-i18n="u.1.d">Novo: Couro de jacaré, leva 10% menos dano. Substitui o Dente de jacaré.</li>
+      <li data-i18n="u.1.e">Pele de sucuri: troca os 5% de dano por fome 25% mais devagar.</li>
+    </ul>
+    <h4 data-i18n="u.1.h3">Fome e sede</h4>
+    <ul>
+      <li data-i18n="u.1.f">As barras caem aos poucos durante a busca, em vez de cair tudo no fim da rodada.</li>
+      <li data-i18n="u.1.g">Barra zerada tira 2 de vida a cada 4 segundos, com aviso na tela.</li>
+      <li data-i18n="u.1.h">Abaixo de 30, a barra pisca e você recebe um aviso.</li>
+      <li data-i18n="u.1.i">Soldado: o ponto fraco agora é só a sede (30% mais), não mais a fome.</li>
+    </ul>
+    <h4 data-i18n="u.1.h4">Partida</h4>
+    <ul>
+      <li data-i18n="u.1.j">Com 3 ou menos vivos, o fogo avança a cada 2 rodadas.</li>
+      <li data-i18n="u.1.k">Online: se quem cuida do relógio da ilha cair, outro jogador assume e a partida continua.</li>
+      <li data-i18n="u.1.l">Novo botão de menu na tela, para quem joga no celular.</li>
+      <li data-i18n="u.1.m">Arte nova para o antídoto, a pele de sucuri, o couro de jacaré e os rastros dos bichos.</li>
+    </ul>
+  </article>
+</section>
+
+</div>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="img/logo-nanosolo.png" alt="Nano Solo Games" class="brand-logo foot-logo">
+    <nav class="social"><a href="index.html" data-i18n="g.nav.home">Início</a></nav>
+    <p class="copy">© <span id="year">2026</span> Nano Solo Games. <span data-i18n="foot.made">Feito no Brasil.</span></p>
+  </div>
+</footer>
+
+<script src="guia.js"></script>
+</body>
+</html>

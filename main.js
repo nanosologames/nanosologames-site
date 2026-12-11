@@ -17,7 +17,9 @@ const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");
 // ------------------------------------------------------------------ textos em inglês
 // (o português é o que está no HTML)
 const EN = {
-  "nav.game": "Burnt Island", "nav.support": "Support", "nav.studio": "The studio",
+  "nav.game": "Burnt Island", "nav.guide": "Guide", "nav.support": "Support", "nav.studio": "The studio",
+  "guide.p": "Want to know how the island works inside? The survivors, the items, the wildlife and the notes of every update, with the game's numbers.",
+  "guide.btn": "Open the island guide",
   "hero.kicker": "Independent studio from Brazil",
   "hero.lead": "Games made by one person, with a lot of stubbornness and the wish to play together with a lot of people. The first one is on its way.",
   "hero.cta": "Meet Burnt Island",
@@ -32,7 +34,7 @@ const EN = {
   "trailer.soon": "Trailer coming soon",
   "cls.title": "The survivors",
   "cls.medico": "Medic", "cls.medico.p": "Heals go further and take less time. Can tell if a blood trail is human or animal.", "cls.medico.c": "Hits weaker with weapons.",
-  "cls.soldado": "Soldier", "cls.soldado.p": "More damage with firearms and reloads in half the time.", "cls.soldado.c": "Gets hungry and thirsty faster.",
+  "cls.soldado": "Soldier", "cls.soldado.p": "More damage with firearms and reloads in half the time.", "cls.soldado.c": "Gets thirsty faster.",
   "cls.atleta": "Runner", "cls.atleta.p": "More time on every search, runs away before anyone else and takes less from animals.", "cls.atleta.c": "Starts with a smaller pocket.",
   "cls.mateiro": "Woodsman", "cls.mateiro.p": "Knows the bush: less hunger and thirst, and food goes further.", "cls.mateiro.c": "Not a good shot.",
   "cls.batedor": "Scout", "cls.batedor.p": "Sees more of the map and finds the clues first.", "cls.batedor.c": "Starts with less health.",

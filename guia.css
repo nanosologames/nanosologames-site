@@ -102,3 +102,13 @@
   .g-fauna article { grid-template-columns: 96px 1fr; }
   .g-fauna img { width: 96px; }
 }
+
+/* Atualizações */
+.g-patch + .g-patch { margin-top: 28px; }
+.a-now { border-top-color: var(--gold); box-shadow: 0 0 0 1px rgba(255, 207, 90, .25); }
+.a-tag { font-family: "Barlow Condensed", sans-serif; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; font-size: 13px; color: var(--ink); background: var(--gold); border-radius: 4px; padding: 2px 8px; }
+.a-pics { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin: 14px 0 4px; }
+.a-pics img { height: 64px; width: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,.5)); }
+.a-count { margin-top: 22px; }
+.g-more { margin-top: 10px; }
+.a-count { grid-template-columns: repeat(3, 1fr); max-width: 640px; margin-left: auto; margin-right: auto; margin-bottom: 0; }

@@ -29,7 +29,7 @@
     <a href="#sobreviventes" data-i18n="g.nav.cls">Sobreviventes</a>
     <a href="#itens" data-i18n="g.nav.items">Itens</a>
     <a href="#bichos" data-i18n="g.nav.fauna">Bichos</a>
-    <a href="#atualizacoes" data-i18n="g.nav.patch">Atualizações</a>
+    <a href="atualizacoes.html" data-i18n="g.nav.patch">Atualizações</a>
   </nav>
   <div class="lang" role="group" aria-label="Idioma">
     <button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button>
@@ -195,7 +195,7 @@
     </div>
     <div>
       <h3 class="g-cat" data-i18n="r.track">Rastrear</h3>
-      <p data-i18n="r.track.p">Leve a pista na mochila até o lugar para onde ela aponta e segure Rastrear. Leva uns 6 segundos e gasta a busca em dobro. Se quem deixou o rastro ainda estiver ali, você o encontra e ataca primeiro. Se ele estiver escondido, quem ataca primeiro é ele.</p>
+      <p data-i18n="r.track.p">Com a pista na mochila, segure Rastrear em qualquer lugar. Leva uns 6 segundos e gasta a busca em dobro. Se quem deixou o rastro estiver ali, você o encontra e ataca primeiro. Se ele estiver escondido, quem ataca primeiro é ele. Se não estiver, o jogo avisa que não tem ninguém por perto. Cada pista serve para 3 tentativas, e a seta dela indica para onde a pessoa foi.</p>
       <h3 class="g-cat" data-i18n="r.hunt">Caçar bichos</h3>
       <p data-i18n="r.hunt.p">Onça, sucuri e jacaré andam pela região deles. Quando mudam de lugar, às vezes deixam rastro. Seguindo o rastro, você chega sem ser visto e dá o primeiro golpe. Mas o bicho pode já ter ido embora: muitas vezes é preciso seguir 2 ou 3 rastros. Morto, o bicho some por 2 rodadas e a ilha inteira fica sabendo.</p>
     </div>
@@ -217,7 +217,7 @@
     <p><b data-i18n="l.2t">Quem começa.</b> <span data-i18n="l.2">Emboscar ou encontrar alguém pelo rastro dá o primeiro golpe, com 50% a mais de dano.</span></p>
     <p><b data-i18n="l.3t">Fugir.</b> <span data-i18n="l.3">A partir do terceiro turno dá para fugir para um lugar vizinho. Quem foge deixa um rastro de sangue no caminho.</span></p>
     <p><b data-i18n="l.4t">Sangramento.</b> <span data-i18n="l.4">Bala, lâmina, granada e algumas mordidas fazem sangrar: 5 de vida por turno até uma bandagem ou kit parar.</span></p>
-    <p><b data-i18n="l.5t">O que sobra.</b> <span data-i18n="l.5">Quem cai larga tudo no chão. O vencedor tem um tempo para pegar o que quiser antes de seguir.</span></p>
+    <p><b data-i18n="l.5t">O que sobra.</b> <span data-i18n="l.5">Quem você derruba larga tudo, e você tem um tempo para pegar o que quiser antes de seguir. Quem cai longe de você deixa uma mochila largada com parte do que carregava.</span></p>
   </div>
 </section>
 
@@ -239,7 +239,9 @@
 <!-- ATUALIZAÇÕES -->
 <section class="g-sec" id="atualizacoes">
   <h2 class="bi-h2" data-i18n="u.title">Notas de atualização</h2>
-  <article class="g-patch">
+  <p class="g-intro" data-i18n="u.more">Todas as atualizações, da primeira versão até hoje, ficam na página própria.</p>
+  <p class="g-more"><a class="btn btn-ghost" href="atualizacoes.html" data-i18n="u.btn">Ver todas as atualizações</a></p>
+  <article class="g-patch" hidden>
     <header><h3 data-i18n="u.1.title">A ilha está viva</h3><time datetime="2026-12-10" data-i18n="u.1.date">10 de dezembro de 2026</time></header>
     <h4 data-i18n="u.1.h1">Bichos</h4>
     <ul>

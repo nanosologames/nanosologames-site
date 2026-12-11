@@ -17,7 +17,7 @@ const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");
 // ------------------------------------------------------------------ textos em inglês
 // (o português é o que está no HTML)
 const EN = {
-  "nav.game": "Burnt Island", "nav.guide": "Guide", "nav.support": "Support", "nav.studio": "The studio",
+  "nav.game": "Burnt Island", "nav.guide": "Guide", "nav.patch": "Updates", "nav.support": "Support", "nav.studio": "The studio",
   "guide.p": "Want to know how the island works inside? The survivors, the items, the wildlife and the notes of every update, with the game's numbers.",
   "guide.btn": "Open the island guide",
   "hero.kicker": "Independent studio from Brazil",

@@ -89,7 +89,7 @@ const EN = {
   "r.clues": "Clues",
   "r.clues.p": "Whoever leaves a place sometimes leaves something behind: a footprint, a bullet casing, an empty can, an open box or the blood of someone who is hurt. The clue tells which way the person went and whether it is fresh. Clues fade after 2 rounds.",
   "r.track": "Tracking",
-  "r.track.p": "Carry the clue in your bag to the place it points to and hold Track. It takes about 6 seconds and burns search time twice as fast. If whoever left the trail is still there, you find them and strike first. If they are hiding, they strike first.",
+  "r.track.p": "With the clue in your bag, hold Track anywhere. It takes about 6 seconds and burns search time twice as fast. If whoever left the trail is there, you find them and strike first. If they are hiding, they strike first. If not, the game tells you nobody is around. Each clue is good for 3 tries, and its arrow shows where the person went.",
   "r.hunt": "Hunting animals",
   "r.hunt.p": "The jaguar, the anaconda and the caiman roam their own area. When they move, they sometimes leave a trail. Follow it and you arrive unseen and land the first hit. But the animal may be gone already: often you need to follow 2 or 3 trails. Once killed, the animal is gone for 2 rounds and the whole island hears about it.",
   "r.c1": "Footprint", "r.c2": "Blood trail", "r.c3": "Jaguar track", "r.c4": "Anaconda trail", "r.c5": "Caiman trail",
@@ -99,7 +99,7 @@ const EN = {
   "l.2t": "Who goes first.", "l.2": "An ambush, or finding someone through their trail, gives you the first hit, with 50% more damage.",
   "l.3t": "Running.", "l.3": "From the third turn on you can run to a nearby place. Whoever runs leaves a blood trail behind.",
   "l.4t": "Bleeding.", "l.4": "Bullets, blades, grenades and some bites cause bleeding: 5 health per turn until a bandage or medkit stops it.",
-  "l.5t": "What's left.", "l.5": "Whoever falls drops everything on the ground. The winner has some time to take what they want before moving on.",
+  "l.5t": "What's left.", "l.5": "Whoever you take down drops everything, and you have some time to take what you want before moving on. Whoever falls away from you leaves a dropped backpack with part of what they carried.",
 
   "k.title": "Combos",
   "k.intro": "A survivor's weakness can be covered by an item, and their strength can be pushed further. Finding the best combinations is part of the game.",
@@ -107,6 +107,7 @@ const EN = {
   "k.more": "That's just one. The island leaves the rest for you to find.",
 
   "u.title": "Patch notes",
+  "u.more": "Every update, from the first version to today, is on its own page.", "u.btn": "See all updates",
   "u.1.title": "The island is alive", "u.1.date": "December 10, 2026",
   "u.1.h1": "Wildlife", "u.1.h2": "Trophies", "u.1.h3": "Hunger and thirst", "u.1.h4": "Match",
   "u.1.a": "The jaguar, the anaconda and the caiman now roam their area and sometimes leave trails. You can hunt them by following the trails.",

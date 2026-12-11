@@ -15,7 +15,7 @@ const EN = {
   "p.2t": "The search.", "p.2": "Hold Search and the cards on the ground show up one by one. Every second you search makes noise. You can pick up, drop, reload, eat and heal, and everything costs time.",
   "p.3t": "Hiding.", "p.3": "While hidden you stop searching, but whoever arrives can't see you. If someone walks into your place, you strike first.",
   "p.4t": "The trip.", "p.4": "At the end of the search you choose where to go among the nearby places that haven't burned yet. When you leave, you sometimes leave clues behind.",
-  "p.5t": "The fire.", "p.5": "Every 5 rounds a new part of the island burns, in 4 waves, until a single place is left. One round before, the smoke warns you. Anyone in a burning place has 4 seconds to get out before taking heavy damage. While 3 or more are alive, at least 3 places stay free of fire. When only 2 are left, the fire closes in until one place remains, and they meet.",
+  "p.5t": "The fire.", "p.5": "Every 5 rounds a new part of the island burns, in 4 waves, until a single place is left. One round before, the smoke warns you. Anyone in a burning place has 4 seconds to get out before taking heavy damage. While 3 or more are alive, at least 2 places stay free of fire. When only 2 are left, the fire closes in until one place remains, and they meet.",
 
   "c.title": "Survivors",
   "c.intro": "Every survivor has an edge and a price. There is no best class: there is the one that fits the way you play.",
@@ -118,7 +118,7 @@ const EN = {
   "u.1.g": "An empty bar takes 2 health every 4 seconds, with a warning on screen.",
   "u.1.h": "Below 30, the bar flashes and you get a warning.",
   "u.1.i": "Soldier: the weakness is now thirst only (30% more), no longer hunger.",
-  "u.1.j": "With 3 or more alive, the fire stops at 3 places. When 2 are left, it closes in to 1 place, so the match always has an end.",
+  "u.1.j": "With 3 or more alive, the fire stops at 2 places. When 2 are left, it closes in to 1 place, so the match always has an end.",
   "u.1.k": "Online: if whoever keeps the island's clock drops, another player takes over and the match goes on.",
   "u.1.l": "New on-screen menu button, for players on mobile.",
   "u.1.m": "New art for the antidote, the anaconda skin, the caiman hide and the animal trails.",

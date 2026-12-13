@@ -2,6 +2,7 @@
 // O idioma escolhido é o mesmo da primeira página (localStorage "lang").
 const EN = {
   "g.nav.home": "Home", "g.nav.cls": "Survivors", "g.nav.items": "Items", "g.nav.fauna": "Wildlife", "g.nav.patch": "Updates",
+  "c.med.4": "Comes back once with the defibrillator", "c.mat.3": "15% more melee damage", "c.bat.0": "Tracks people 40% faster, and whoever he follows only notices at the end",
   "g.back": "← Back to home",
   "g.title": "Island guide",
   "g.lead": "Everything that happens in a match, with the game's numbers. For those who want to know the island inside out before setting foot on it.",

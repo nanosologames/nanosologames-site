@@ -1,7 +1,7 @@
 // Atualizações: o português está no HTML; aqui fica o inglês.
 // O idioma escolhido é o mesmo das outras páginas (localStorage "lang").
 const EN = {
-  "g.nav.home": "Home", "a.nav.guide": "Guide", "a.nav.now": "Current update", "a.nav.hist": "History",
+  "g.nav.home": "Home", "g.nav.rv": "Reviews", "a.nav.guide": "Guide", "a.nav.now": "Current update", "a.nav.hist": "History",
   "g.back": "← Back to home",
   "a.title": "Updates",
   "a.lead": "The island changes almost every day. Everything that came in, went out or was tuned is here, newest first.",

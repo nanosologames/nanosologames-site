@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avaliações | Burnt Island</title>
+<meta name="description" content="O que dizem os jogadores da beta de Burnt Island, battle royale de cartas com elementos de sobrevivência.">
+<meta property="og:title" content="Avaliações de Burnt Island">
+<meta property="og:description" content="O que dizem os jogadores da beta. 16 jogadores e só um sobreviverá.">
+<meta property="og:image" content="https://nanosologames.com/img/og.jpg">
+<meta property="og:url" content="https://nanosologames.com/avaliacoes.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nanosologames.com/img/og.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guia.css">
+<link rel="stylesheet" href="avaliacoes.css">
+</head>
+<body class="guia rv-page" data-title-en="Reviews | Burnt Island" data-title-zh="玩家评价 | Burnt Island">
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Nano Solo Games">
+    <img src="img/logo-nanosolo.png" alt="Nano Solo Games" class="brand-logo">
+  </a>
+  <nav class="nav-links">
+    <a href="index.html" data-i18n="nav.home">Início</a>
+    <a href="beta.html" data-i18n="nav.play">Jogar</a>
+    <a href="guia.html" data-i18n="nav.guide">Guia</a>
+    <a href="atualizacoes.html" data-i18n="nav.patch">Atualizações</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+
+  </div>
+</header>
+
+<main>
+
+<section class="g-hero">
+  <div class="wrap">
+    <a class="g-back" href="index.html" data-i18n="g.back">← Voltar para o início</a>
+    <img class="g-logo" id="bi-logo" src="img/logo-burnt-pt.png" data-pt="img/logo-burnt-pt.png" data-en="img/logo-burnt-en.png" alt="Burnt Island">
+    <h1 class="bi-h2" data-i18n="rv.title">Avaliações</h1>
+    <p class="g-lead" data-i18n="rv.lead">O que dizem os sobreviventes que já pisaram na ilha, escrito no fim de uma partida ou aqui mesmo, por quem jogou.</p>
+  </div>
+</section>
+
+<div class="g-body">
+<div class="wrap">
+
+<section class="rv-sum" id="rv-sum" hidden>
+  <div class="rv-score">
+    <div class="rv-big" id="rv-avg">-</div>
+    <div class="rv-stars" id="rv-avg-stars"></div>
+    <div class="rv-count" id="rv-count"></div>
+  </div>
+  <div class="rv-bars" id="rv-bars"></div>
+</section>
+
+<div class="rv-write">
+  <button class="btn btn-orange" id="rv-open" data-i18n="rv.write">Escrever uma avaliação</button>
+</div>
+
+<form class="rv-form" id="rv-form" hidden>
+  <h2 class="bi-h2" data-i18n="rv.f.title">Conte como foi</h2>
+  <p class="rv-f-note" data-i18n="rv.f.note">Jogou Burnt Island? Deixe sua avaliação. Ela aparece aqui depois que o estúdio der uma olhada.</p>
+
+  <label data-i18n="rv.f.stars">Sua nota</label>
+  <div class="rv-pick-stars" id="rv-f-stars">
+    <button type="button" data-v="1">★</button><button type="button" data-v="2">★</button><button type="button" data-v="3">★</button><button type="button" data-v="4">★</button><button type="button" data-v="5">★</button>
+  </div>
+
+  <label data-i18n="rv.f.cls">Com quem você jogou</label>
+  <div class="rv-pick-cls" id="rv-f-cls"></div>
+
+  <label for="rv-f-text" data-i18n="rv.f.text">Sua avaliação</label>
+  <textarea id="rv-f-text" maxlength="1000" rows="4"></textarea>
+
+  <div class="rv-f-row">
+    <div>
+      <label for="rv-f-name" data-i18n="rv.f.name">Seu nome ou apelido (opcional)</label>
+      <input id="rv-f-name" maxlength="60">
+    </div>
+    <div>
+      <label for="rv-f-country" data-i18n="rv.f.country">Seu país</label>
+      <select id="rv-f-country"></select>
+    </div>
+  </div>
+
+  <div class="rv-f-send">
+    <button class="btn btn-fire" type="submit" id="rv-f-send" data-i18n="rv.f.send">Enviar avaliação</button>
+    <span class="rv-f-msg" id="rv-f-msg"></span>
+  </div>
+</form>
+
+<div class="rv-filters" id="rv-filters" hidden>
+  <button class="rv-chip on" data-stars="" data-i18n="rv.all">Todas</button>
+  <button class="rv-chip" data-stars="5">★ 5</button>
+  <button class="rv-chip" data-stars="4">★ 4</button>
+  <button class="rv-chip" data-stars="3">★ 3</button>
+  <button class="rv-chip" data-stars="2">★ 2</button>
+  <button class="rv-chip" data-stars="1">★ 1</button>
+  <select class="rv-country" id="rv-country" aria-label="País"></select>
+</div>
+
+<div class="rv-grid" id="rv-grid"></div>
+<p class="rv-empty" id="rv-empty" hidden data-i18n="rv.empty">Ainda não tem avaliação por aqui. Jogue uma partida e seja a primeira pessoa a contar como foi.</p>
+<div class="rv-more"><button class="btn btn-ghost" id="rv-more" hidden data-i18n="rv.more">Ver mais</button></div>
+
+<div class="guide-cta">
+  <p data-i18n="rv.cta.p">Jogou? No fim da partida, conte o que achou. Sua avaliação pode aparecer aqui.</p>
+  <a class="btn btn-fire" href="beta.html" data-i18n="rv.cta.btn">Jogar a beta</a>
+</div>
+
+</div>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="img/logo-nanosolo.png" alt="Nano Solo Games" class="brand-logo foot-logo">
+    <p class="copy">© <span id="year">2026</span> Nano Solo Games. <span data-i18n="foot.made">Feito no Brasil.</span></p>
+  </div>
+</footer>
+
+<script src="lang.js"></script>
+<script src="rv.js"></script>
+<script src="avaliacoes.js"></script>
+</body>
+</html>

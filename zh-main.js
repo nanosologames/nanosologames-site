@@ -1,7 +1,7 @@
 // Textos em chinês simplificado da primeira página.
 const ZH = {
   "_title": "Nano Solo Games | Burnt Island",
-  "nav.game": "Burnt Island", "nav.guide": "指南", "nav.patch": "更新", "nav.support": "支持我们", "nav.studio": "工作室",
+  "nav.game": "Burnt Island", "nav.guide": "指南", "nav.patch": "更新", "nav.rv": "评价", "nav.support": "支持我们", "nav.studio": "工作室",
   "nav.play": "开玩", "nav.story": "故事",
   "guide.p": "想知道这座岛背后是怎么运作的吗？幸存者、道具、野兽，还有每次更新的说明，附带游戏里的具体数值。",
   "guide.btn": "打开岛屿指南",

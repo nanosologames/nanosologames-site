@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Painel | Nano Solo</title>
+<link rel="icon" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guia.css">
+<link rel="stylesheet" href="avaliacoes.css">
+</head>
+<body class="guia">
+
+<div class="pn">
+  <form class="pn-login" id="pn-login" hidden>
+    <h2 class="bi-h2" style="margin-top:0">Painel</h2>
+    <label>E-mail da conta</label>
+    <input id="pn-email" type="email" autocomplete="username">
+    <label>Senha</label>
+    <input id="pn-pass" type="password" autocomplete="current-password">
+    <p class="pn-msg" id="pn-lmsg"></p>
+    <button class="btn btn-orange" type="submit">Entrar</button>
+  </form>
+
+  <div id="pn-app" hidden>
+    <div class="pn-bar">
+      <h2 class="bi-h2" style="margin:0">Avaliações</h2>
+      <div><a class="btn btn-ghost" href="avaliacoes.html" target="_blank" style="font-size:15px;padding:8px 14px">Ver no site</a>
+      <button class="btn btn-ghost" id="pn-out" style="font-size:15px;padding:8px 14px;background:none;cursor:pointer">Sair</button></div>
+    </div>
+    <div class="pn-wrap">
+      <div class="pn-side" id="pn-tabs">
+        <button data-tab="aguardando">Aguardando (pelo site)</button>
+        <button data-tab="novas" class="on">No site</button>
+        <button data-tab="barradas">Barradas pelo filtro</button>
+        <button data-tab="destaque">Destaques</button>
+        <button data-tab="escondidas">Escondidas</button>
+        <button data-tab="privadas">Só para o estúdio</button>
+      </div>
+      <div class="pn-main" id="pn-list"></div>
+    </div>
+  </div>
+</div>
+
+<script src="rv.js"></script>
+<script src="painel.js"></script>
+</body>
+</html>

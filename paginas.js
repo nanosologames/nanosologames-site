@@ -1,7 +1,7 @@
 // Páginas "A história" e "Como jogar": o português está no HTML; aqui fica o inglês.
 // O idioma escolhido é o mesmo da primeira página (localStorage "lang").
 const EN = {
-  "g.nav.home": "Home", "g.nav.patch": "Updates", "h.nav.how": "How to play", "h.nav.guide": "Guide", "h.nav.story": "The story",
+  "g.nav.home": "Home", "g.nav.rv": "Reviews", "g.nav.patch": "Updates", "h.nav.how": "How to play", "h.nav.guide": "Guide", "h.nav.story": "The story",
   "g.back": "← Back to home",
   "foot.made": "Made in Brazil.",
 

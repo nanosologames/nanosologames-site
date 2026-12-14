@@ -1,7 +1,7 @@
 // Textos em chinês simplificado do Guia da ilha.
 const ZH = {
   "_title": "海岛指南 | Burnt Island",
-  "g.nav.home": "首页", "g.nav.cls": "幸存者", "g.nav.items": "物品", "g.nav.fauna": "野生动物", "g.nav.patch": "更新",
+  "g.nav.home": "首页", "g.nav.rv": "评价", "g.nav.cls": "幸存者", "g.nav.items": "物品", "g.nav.fauna": "野生动物", "g.nav.patch": "更新",
   "c.med.4": "可借助除颤器复活一次", "c.mat.3": "刀刃武器（小刀和砍刀）伤害提高 15%", "c.bat.0": "追踪速度快 40%，被他跟上的人直到最后一刻才会察觉",
   "g.back": "← 返回首页",
   "g.title": "海岛指南",

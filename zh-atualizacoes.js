@@ -1,7 +1,7 @@
 // Textos em chinês simplificado da página de atualizações.
 const ZH = {
   "_title": "更新日志 | Burnt Island",
-  "g.nav.home": "首页", "a.nav.guide": "指南", "a.nav.now": "最新更新", "a.nav.hist": "历史版本",
+  "g.nav.home": "首页", "g.nav.rv": "评价", "a.nav.guide": "指南", "a.nav.now": "最新更新", "a.nav.hist": "历史版本",
   "g.back": "← 返回首页",
   "a.title": "更新日志",
   "a.lead": "这座岛几乎每天都在变。新增、移除和调整的内容全都在这里，按时间从新到旧排列。",

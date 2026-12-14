@@ -1,6 +1,6 @@
 // Página da beta: o português está no HTML; aqui ficam o inglês e o chinês.
 const B_EN = {
-  "nav.home": "Home", "nav.how": "How to play", "nav.guide": "Guide", "nav.patch": "Updates",
+  "nav.home": "Home", "nav.how": "How to play", "nav.guide": "Guide", "nav.patch": "Updates", "nav.rv": "Reviews",
   "b.kicker": "Open beta",
   "b.title": "The island is open",
   "b.lead": "A card battle royale with survival elements. 16 players, and only one will survive. Free, right in your browser, nothing to download.",
@@ -25,7 +25,7 @@ const B_EN = {
   "foot.made": "Made in Brazil.",
 };
 const B_ZH = {
-  "nav.home": "首页", "nav.how": "玩法", "nav.guide": "指南", "nav.patch": "更新",
+  "nav.home": "首页", "nav.how": "玩法", "nav.guide": "指南", "nav.patch": "更新", "nav.rv": "评价",
   "b.kicker": "公开测试",
   "b.title": "小岛已开放",
   "b.lead": "一款带生存元素的卡牌大逃杀。16 名玩家，只有一人能活下来。免费，直接在浏览器中游玩，无需下载。",

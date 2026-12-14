@@ -2,7 +2,7 @@
 const ZH = {
   "_title.historia": "故事 | Burnt Island",
   "_title.como": "玩法说明 | Burnt Island",
-  "g.nav.home": "首页", "g.nav.patch": "更新", "h.nav.how": "玩法说明", "h.nav.guide": "指南", "h.nav.story": "故事",
+  "g.nav.home": "首页", "g.nav.rv": "评价", "g.nav.patch": "更新", "h.nav.how": "玩法说明", "h.nav.guide": "指南", "h.nav.story": "故事",
   "g.back": "← 返回首页",
   "foot.made": "巴西制造。",
 

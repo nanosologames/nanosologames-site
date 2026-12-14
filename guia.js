@@ -2,7 +2,7 @@
 // O idioma escolhido é o mesmo da primeira página (localStorage "lang").
 const EN = {
   "g.nav.home": "Home", "g.nav.cls": "Survivors", "g.nav.items": "Items", "g.nav.fauna": "Wildlife", "g.nav.patch": "Updates",
-  "c.med.4": "Comes back once with the defibrillator", "c.mat.3": "15% more melee damage", "c.bat.0": "Tracks people 40% faster, and whoever he follows only notices at the end",
+  "c.med.4": "Comes back once with the defibrillator", "c.mat.3": "15% more damage with blades (knife and machete)", "c.bat.0": "Tracks people 40% faster, and whoever he follows only notices at the end",
   "g.back": "← Back to home",
   "g.title": "Island guide",
   "g.lead": "Everything that happens in a match, with the game's numbers. For those who want to know the island inside out before setting foot on it.",
@@ -10,11 +10,11 @@ const EN = {
   "g.toc.6": "Noise and trails", "g.toc.7": "The fight", "g.toc.8": "Combos", "g.toc.9": "Updates",
 
   "p.title": "The match",
-  "p.intro": "Sixteen people are dropped by boat on an island that is on fire. Every round has a search and a trip. The last one alive wins.",
+  "p.intro": "Sixteen people are dropped by boat on the island. Every round has a search and a trip. The last one alive wins.",
   "p.f1": "players per match", "p.f2": "of searching in each place", "p.f3": "to choose the next place", "p.f4": "health at the start",
   "p.1t": "The drop.", "p.1": "Everyone picks where to land on the map at the same time. Places with more items draw more people.",
   "p.2t": "The search.", "p.2": "Hold Search and the cards on the ground show up one by one. Every second you search makes noise. You can pick up, drop, reload, eat and heal, and everything costs time.",
-  "p.3t": "Hiding.", "p.3": "While hidden you stop searching, but whoever arrives can't see you. If someone walks into your place, you strike first.",
+  "p.3t": "The trap.", "p.3": "With a trap in your bag, hold Set trap until the bar fills. Whoever tracks you or searches loudly in your place falls into it: they lose health, bleed and you strike first. It lasts one round.",
   "p.4t": "The trip.", "p.4": "At the end of the search you choose where to go among the nearby places that haven't burned yet. When you leave, you sometimes leave clues behind.",
   "p.5t": "The fire.", "p.5": "Every 5 rounds a new part of the island burns, in 4 waves, until a single place is left. One round before, the smoke warns you. Anyone in a burning place has 4 seconds to get out before taking heavy damage. While 3 or more are alive, at least 2 places stay free of fire. When only 2 are left, the fire closes in until one place remains, and they meet.",
 
@@ -24,7 +24,7 @@ const EN = {
   "c.med.1": "Heals restore 50% more", "c.med.2": "Heals in 40% less time", "c.med.3": "Can tell if a blood trail is human or animal", "c.med.c": "10% less damage with weapons",
   "c.sol.1": "15% more damage with firearms", "c.sol.2": "Reloads in half the time", "c.sol.c": "Gets 30% thirstier",
   "c.atl.1": "8 extra seconds on every search", "c.atl.2": "Can run from a fight 1 turn earlier", "c.atl.3": "Takes 30% less damage from animals", "c.atl.c": "Starts with 1 less pocket slot",
-  "c.mat.1": "Gets 40% less hungry and thirsty", "c.mat.2": "Food and water go 50% further", "c.mat.c": "10% less damage with firearms",
+  "c.mat.1": "Gets 25% less hungry and thirsty", "c.mat.c": "10% less damage with firearms",
   "c.bat.1": "Reveals more fog on the map", "c.bat.2": "Finds the clues first when searching", "c.bat.3": "Can tell if blood is human or animal", "c.bat.c": "Starts with 15 less health",
 
   "v.title": "Health, hunger and thirst",
@@ -86,11 +86,11 @@ const EN = {
 
   "r.title": "Noise, clues and trails",
   "r.noise": "Noise",
-  "r.noise.p": "The noise bar goes up as you search, force boxes and shoot. At low, no one hears you. At medium, animals may come. At high, other players nearby too. Whoever comes after your noise takes a few seconds to arrive, and that is your time to decide: fight, hide or leave.",
+  "r.noise.p": "The noise bar goes up as you search, force boxes and shoot. At low, no one hears you. At medium, animals may come. At high, other players nearby too. Whoever comes after your noise takes a few seconds to arrive, and that is your time to decide: fight, set a trap or leave.",
   "r.clues": "Clues",
   "r.clues.p": "Whoever leaves a place sometimes leaves something behind: a footprint, a bullet casing, an empty can, an open box or the blood of someone who is hurt. The clue tells which way the person went and whether it is fresh. Clues fade after 2 rounds.",
   "r.track": "Tracking",
-  "r.track.p": "With the clue in your bag, hold Track anywhere. It takes about 6 seconds and burns search time twice as fast. If whoever left the trail is there, you find them and strike first. If they are hiding, they strike first. If not, the game tells you nobody is around. Each clue is good for 3 tries, and its arrow shows where the person went.",
+  "r.track.p": "With the clue in your bag, hold Track anywhere. It takes about 6 seconds and burns search time twice as fast. If whoever left the trail is there, you find them and strike first. If they set a trap, you fall into it and they strike first. If not, the game tells you nobody is around. Each clue is good for 3 tries, and its arrow shows where the person went.",
   "r.hunt": "Hunting animals",
   "r.hunt.p": "The jaguar, the anaconda and the caiman roam their own area. When they move, they sometimes leave a trail. Follow it and you arrive unseen and land the first hit. But the animal may be gone already: often you need to follow 2 or 3 trails. Once killed, the animal is gone for 2 rounds and the whole island hears about it.",
   "r.c1": "Footprint", "r.c2": "Blood trail", "r.c3": "Jaguar track", "r.c4": "Anaconda trail", "r.c5": "Caiman trail",

@@ -64,7 +64,7 @@
 <!-- A PARTIDA -->
 <section class="g-sec" id="partida">
   <h2 class="bi-h2" data-i18n="p.title">A partida</h2>
-  <p class="g-intro" data-i18n="p.intro">Dezesseis pessoas são largadas de barco numa ilha que está pegando fogo. Cada rodada tem uma busca e uma viagem. Ganha quem for o último vivo.</p>
+  <p class="g-intro" data-i18n="p.intro">Dezesseis pessoas são largadas de barco na ilha. Cada rodada tem uma busca e uma viagem. Ganha quem for o último vivo.</p>
   <div class="g-facts">
     <div><b>16</b><span data-i18n="p.f1">participantes por partida</span></div>
     <div><b>60 s</b><span data-i18n="p.f2">de busca em cada lugar</span></div>
@@ -74,7 +74,7 @@
   <ol class="steps g-steps">
     <li><b data-i18n="p.1t">A descida.</b> <span data-i18n="p.1">Todo mundo escolhe onde descer no mapa ao mesmo tempo. Lugares com mais itens atraem mais gente.</span></li>
     <li><b data-i18n="p.2t">A busca.</b> <span data-i18n="p.2">Segure Vasculhar e as cartas do chão aparecem uma a uma. Cada segundo procurando faz barulho. Você pode pegar, largar, recarregar, comer e se curar, e tudo gasta tempo.</span></li>
-    <li><b data-i18n="p.3t">Esconder-se.</b> <span data-i18n="p.3">Escondido, você não procura mais, mas quem chegar não te vê. Se alguém entrar no seu lugar, você ataca primeiro.</span></li>
+    <li><b data-i18n="p.3t">A armadilha.</b> <span data-i18n="p.3">Com uma armadilha na mochila, segure Armar armadilha até a barra encher. Quem te rastrear ou vasculhar alto no seu lugar cai nela: perde vida, sangra e você ataca primeiro. Ela dura uma rodada.</span></li>
     <li><b data-i18n="p.4t">A viagem.</b> <span data-i18n="p.4">No fim da busca você escolhe para onde ir entre os lugares próximos que ainda não queimaram. Ao sair, às vezes você deixa pistas para trás.</span></li>
     <li><b data-i18n="p.5t">O fogo.</b> <span data-i18n="p.5">A cada 5 rodadas uma nova parte da ilha queima, em 4 ondas, até sobrar um só lugar. Uma rodada antes, a fumaça avisa. Quem fica num lugar queimando tem 4 segundos para sair antes de tomar dano pesado. Enquanto houver 3 ou mais vivos, sobram pelo menos 2 lugares sem fogo. Quando restam só 2, o fogo fecha até sobrar um lugar, e eles se encontram.</span></li>
   </ol>
@@ -95,7 +95,7 @@
       <ul><li data-i18n="c.atl.1">8 segundos a mais em cada busca</li><li data-i18n="c.atl.2">Pode fugir da luta 1 turno antes</li><li data-i18n="c.atl.3">Leva 30% menos dano de bichos</li></ul>
       <p class="g-cost" data-i18n="c.atl.c">Começa com 1 espaço a menos no bolso</p></div></article>
     <article style="--c:#6a8a3a"><img src="img/mateiro.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.mateiro">Mateiro</h3>
-      <ul><li data-i18n="c.mat.1">Sente 40% menos fome e sede</li><li data-i18n="c.mat.2">Comida e água rendem 50% a mais</li><li data-i18n="c.mat.3">15% mais dano corpo a corpo</li></ul>
+      <ul><li data-i18n="c.mat.1">Sente 25% menos fome e sede</li><li data-i18n="c.mat.3">15% mais dano com arma branca (faca e facão)</li></ul>
       <p class="g-cost" data-i18n="c.mat.c">10% menos dano com arma de fogo</p></div></article>
     <article style="--c:#7f72a8"><img src="img/batedor.jpg" alt="" loading="lazy"><div><h3 data-i18n="cls.batedor">Batedor</h3>
       <ul><li data-i18n="c.bat.0">Rastreia gente 40% mais rápido, e quem ele segue só percebe no fim</li><li data-i18n="c.bat.1">Revela mais névoa no mapa</li><li data-i18n="c.bat.2">Acha as pistas primeiro ao vasculhar</li><li data-i18n="c.bat.3">Sabe se o sangue é de gente ou de bicho</li></ul>
@@ -189,13 +189,13 @@
   <div class="g-two">
     <div>
       <h3 class="g-cat" data-i18n="r.noise">O barulho</h3>
-      <p data-i18n="r.noise.p">A barra de barulho sobe enquanto você vasculha, força caixas e atira. Em baixo, ninguém te ouve. Em médio, bichos podem vir. Em alto, outros jogadores por perto também. Quem vem atrás do seu barulho demora alguns segundos para chegar, e esse é o tempo que você tem para decidir: lutar, se esconder ou sair.</p>
+      <p data-i18n="r.noise.p">A barra de barulho sobe enquanto você vasculha, força caixas e atira. Em baixo, ninguém te ouve. Em médio, bichos podem vir. Em alto, outros jogadores por perto também. Quem vem atrás do seu barulho demora alguns segundos para chegar, e esse é o tempo que você tem para decidir: lutar, armar uma armadilha ou sair.</p>
       <h3 class="g-cat" data-i18n="r.clues">As pistas</h3>
       <p data-i18n="r.clues.p">Quem sai de um lugar às vezes deixa algo para trás: pegada, cápsula de bala, lata vazia, caixa aberta ou sangue de quem está ferido. A pista diz para que lado a pessoa foi e se é fresca. Pistas somem depois de 2 rodadas.</p>
     </div>
     <div>
       <h3 class="g-cat" data-i18n="r.track">Rastrear</h3>
-      <p data-i18n="r.track.p">Com a pista na mochila, segure Rastrear em qualquer lugar. Leva uns 6 segundos e gasta a busca em dobro. Se quem deixou o rastro estiver ali, você o encontra e ataca primeiro. Se ele estiver escondido, quem ataca primeiro é ele. Se não estiver, o jogo avisa que não tem ninguém por perto. Cada pista serve para 3 tentativas, e a seta dela indica para onde a pessoa foi.</p>
+      <p data-i18n="r.track.p">Com a pista na mochila, segure Rastrear em qualquer lugar. Leva uns 6 segundos e gasta a busca em dobro. Se quem deixou o rastro estiver ali, você o encontra e ataca primeiro. Se ele tiver armado uma armadilha, você cai nela e quem ataca primeiro é ele. Se não estiver, o jogo avisa que não tem ninguém por perto. Cada pista serve para 3 tentativas, e a seta dela indica para onde a pessoa foi.</p>
       <h3 class="g-cat" data-i18n="r.hunt">Caçar bichos</h3>
       <p data-i18n="r.hunt.p">Onça, sucuri e jacaré andam pela região deles. Quando mudam de lugar, às vezes deixam rastro. Seguindo o rastro, você chega sem ser visto e dá o primeiro golpe. Mas o bicho pode já ter ido embora: muitas vezes é preciso seguir 2 ou 3 rastros. Morto, o bicho some por 2 rodadas e a ilha inteira fica sabendo.</p>
     </div>

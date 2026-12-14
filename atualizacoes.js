@@ -32,7 +32,7 @@ const EN = {
   "u.6.q": "Every animal has its own sound in fights, and the jararaca and anaconda attacks are now animated.",
   "u.6.h5": "Survivors",
   "u.6.r": "The Scout becomes a manhunter: tracks people 40% faster, and whoever he follows only notices at the end.",
-  "u.6.s": "Woodsman: 15% more melee damage. With jararaca venom on the machete, that is his combo.",
+  "u.6.s": "Woodsman: 15% more damage with blades, knife and machete. With jararaca venom on the machete, that is his combo. Hunger and thirst now drop 25% slower, with no bonus on food.",
   "u.6.t": "Medic: defibrillator. Only he can use it: he comes back once with 30 health, no bleeding and no venom.",
   "u.6.h6": "Search and fights",
   "u.6.u": "Drawers and cabinets in buildings: one click opens them, with little noise. But a spider or a scorpion may be inside.",

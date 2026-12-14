@@ -56,7 +56,7 @@ const EN = {
   "j.l.8t": "Animals and trophies",
   "j.l.8": "The jaguar, the anaconda, the caiman and the boar pack live in certain corners of the island and leave trails when they move. The big ones drop trophies: the jaguar's tooth raises your damage against people, the caiman's hide protects you, the anaconda's skin keeps hunger away and the pit viper's venom poisons blades and arrows. The hunting map shows where each one lives.",
   "j.l.9t": "Traps and bait",
-  "j.l.9": "An armed trap catches whoever comes tracking you, and you strike first. Blood from slain animals becomes bait: drop it and it turns into a fake trail pointing wherever you want.",
+  "j.l.9": "An armed trap catches whoever comes tracking you or searches loudly in your place, and you strike first. Blood from slain animals becomes bait: drop it and it turns into a fake trail pointing wherever you want.",
   "j.l.10t": "The fire rules",
   "j.l.10": "Every few rounds a part of the island burns, always from the outside in. The smoke warns you one round before. Whoever stays in the fire has a few seconds to get out. In the end only one place is left, and whoever is still alive meets there.",
   "j.cta.p": "Want the game's numbers, item by item, animal by animal?",

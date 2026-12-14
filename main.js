@@ -64,6 +64,9 @@ const EN = {
   "beta.how": "How to play", "beta.story": "The story", "beta.guide": "Island guide",
   "goal.kicker": "Enjoying the game?", "goal.title": "Help Burnt Island reach Steam",
   "goal.p": "The beta is free and will stay free. If you liked it, any amount helps cover what has already been spent to take the game to Steam.",
+  "st.kicker": "The story", "st.title": "The world broke. The island is the last way out.",
+  "st.p": "The soil no longer grows food, clean water is gone and money buys almost nothing. Those who could locked themselves behind walls. Outside, all that is left is a TV show: sixteen people on a burning island, and whoever gets out alive secures their family's life.",
+  "st.btn": "Read the story",
   "goal.of": "of", "goal.btn": "Support us on Ko-fi",
   "goal.note": "Burnt Island's current art was generated with artificial intelligence. Every amount above the goal goes to hiring artists and illustrators, who will redo the game's art while keeping today's look.",
 };

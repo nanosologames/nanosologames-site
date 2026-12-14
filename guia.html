@@ -14,7 +14,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="guia.css">
 </head>
@@ -32,7 +32,7 @@
     <a href="atualizacoes.html" data-i18n="g.nav.patch">Atualizações</a>
   </nav>
   <div class="lang" role="group" aria-label="Idioma">
-    <button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button>
+    
   </div>
 </header>
 
@@ -312,6 +312,8 @@
   </div>
 </footer>
 
+<script src="lang.js"></script>
+<script src="zh-guia.js"></script>
 <script src="guia.js"></script>
 </body>
 </html>

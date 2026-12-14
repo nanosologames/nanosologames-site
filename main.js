@@ -39,9 +39,9 @@ const EN = {
   "cls.title": "The survivors",
   "cls.medico": "Medic", "cls.medico.p": "Heals go further and take less time. Can tell if a blood trail is human or animal.", "cls.medico.c": "Hits weaker with weapons.",
   "cls.soldado": "Soldier", "cls.soldado.p": "More damage with firearms and reloads in half the time.", "cls.soldado.c": "Gets thirsty faster.",
-  "cls.atleta": "Runner", "cls.atleta.p": "More time on every search, runs away before anyone else and takes less from animals.", "cls.atleta.c": "Starts with a smaller pocket.",
-  "cls.mateiro": "Woodsman", "cls.mateiro.p": "Knows the bush: less hunger and thirst, and food goes further.", "cls.mateiro.c": "Not a good shot.",
-  "cls.batedor": "Scout", "cls.batedor.p": "Sees more of the map and finds the clues first.", "cls.batedor.c": "Starts with less health.",
+  "cls.atleta": "Runner", "cls.atleta.p": "More time on every search, runs away before anyone else and takes less from animals.", "cls.atleta.c": "Gets hungrier and thirstier.",
+  "cls.mateiro": "Woodsman", "cls.mateiro.p": "Knows the bush: less hunger and thirst, and hits harder with knife and machete.", "cls.mateiro.c": "Not a good shot.",
+  "cls.batedor": "Scout", "cls.batedor.p": "A people hunter: tracks faster, steps lightly and finds the clues first.", "cls.batedor.c": "Starts with less health.",
   "fauna.title": "The island hunts too", "fauna.onca": "Jaguar", "fauna.jararaca": "Pit viper", "fauna.jacare": "Caiman",
   "sup.kicker": "Support the project", "sup.q1": "Want to play?", "sup.c1t": "Get the game on Catarse", "sup.q2": "Want to help right now?", "perks.from": "From R$ 5", "perks.1": "Closed tests before everyone else", "perks.2": "Behind-the-scenes devlog", "perks.3": "Vote on what comes next", "perks.4": "Your name in the credits", "sup.c2t": "Back us on Apoia.se", "sup.title": "Help Burnt Island get off the island",
   "sup.p1": "The game is not on sale yet. The Catarse campaign starts on December 15, 7 pm (Brasília time), and backers get the game, a spot in the credits and can get physical rewards, like numbered 3D printed statues. It is all or nothing: the money only arrives if the goal is reached.",
@@ -68,6 +68,8 @@ const EN = {
   "st.p": "The soil no longer grows food, clean water is gone and money buys almost nothing. Those who could locked themselves behind walls. Outside, all that is left is a TV show: sixteen people dropped on an island, and whoever gets out alive secures their family's life.",
   "st.btn": "Read the story",
   "goal.of": "of", "goal.btn": "Support us on Ko-fi",
+  "kofi.btn": "Support us on Ko-fi", "kofi.c2t": "Back us on Ko-fi", "kofi.from": "From US$ 3",
+  "kofi.p3": "No need to wait for the campaign. On Ko-fi you can help the studio right now, follow the behind-the-scenes devlog and join the closed tests of new versions.",
   "goal.note": "Burnt Island's current art was generated with artificial intelligence. Every amount above the goal goes to hiring artists and illustrators, who will redo the game's art while keeping today's look, and animators and visual effects artists, to give the game new animations.",
   "fut.kicker": "Where we want to go", "fut.title": "A game for the whole world to play and compete in",
   "fut.p": "Burnt Island was born as a new way to play battle royale: with cards, reading the island and making decisions, instead of aim and reflexes. We want to take this idea far. The plan is to make it a competitive game, played all over the world, with fair ranked play and matches anyone can follow.",
@@ -79,22 +81,22 @@ const EN = {
 const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve", "beta.soon": "Em breve" };
 
 const PT = {};
+const TITLE_PT = document.title;
 document.querySelectorAll("[data-i18n]").forEach(el => { PT[el.dataset.i18n] = el.textContent; });
 Object.assign(PT, PT_EXTRA);
-let lang = localStorage.getItem("lang") || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en");
-const t = k => (lang === "en" ? EN : PT)[k] ?? PT[k] ?? k;
+let lang = window.SITE_LANG || "pt";
+const ZHD = typeof ZH !== "undefined" ? ZH : {};
+const t = k => (lang === "en" ? EN : lang === "zh" ? ZHD : PT)[k] ?? PT[k] ?? k;
 
 function applyLang() {
-  document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+  document.documentElement.lang = HTML_LANG[lang];
+  document.title = lang === "zh" && ZHD._title ? ZHD._title : TITLE_PT;
   document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
-  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
-  const lg = document.getElementById("bi-logo"); lg.src = lg.dataset[lang];
+  const lg = document.getElementById("bi-logo"); lg.src = lg.dataset[lang] || lg.dataset.en;
   setupSupport();
   tick();
 }
-document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
-  lang = b.dataset.lang; localStorage.setItem("lang", lang); applyLang();
-}));
+document.addEventListener("sitelang", e => { lang = e.detail; applyLang(); });
 
 // ------------------------------------------------------------------ links
 function setupLinks() {
@@ -112,16 +114,15 @@ function setupLinks() {
 
 // apoio contínuo: Apoia.se no site em português, Ko-fi no site em inglês (quando existir)
 function setupSupport() {
-  const useKofi = lang === "en" && LINKS.kofi;
+  const useKofi = lang !== "pt" && LINKS.kofi;
   const ap = document.getElementById("btn-apoiase");
   const url = useKofi ? LINKS.kofi : LINKS.apoiase;
   if (url) { ap.href = url; ap.target = "_blank"; ap.rel = "noopener"; ap.style.display = ""; } else ap.style.display = "none";
   if (useKofi) {
-    ap.textContent = "Support us on Ko-fi";
-    document.querySelector('[data-i18n="sup.c2t"]').textContent = "Back us on Ko-fi";
-    document.getElementById("perks-from").textContent = "From US$ 3";
-    document.querySelector('[data-i18n="sup.p3"]').textContent =
-      "No need to wait for the campaign. On Ko-fi you can help the studio right now, follow the behind-the-scenes devlog and join the closed tests of new versions.";
+    ap.textContent = t("kofi.btn");
+    document.querySelector('[data-i18n="sup.c2t"]').textContent = t("kofi.c2t");
+    document.getElementById("perks-from").textContent = t("kofi.from");
+    document.querySelector('[data-i18n="sup.p3"]').textContent = t("kofi.p3");
   }
   // jogue a beta + meta
   const beta = document.getElementById("btn-beta");
@@ -129,7 +130,7 @@ function setupSupport() {
   else { beta.textContent = t("beta.soon"); beta.classList.add("off"); }
   const gb = document.getElementById("btn-goal");
   if (url) { gb.href = url; gb.target = "_blank"; gb.rel = "noopener"; gb.style.display = ""; } else gb.style.display = "none";
-  if (!useKofi) gb.textContent = t("goal.btn");
+  gb.textContent = useKofi ? t("kofi.btn") : t("goal.btn");
   const brl = v => "R$ " + Number(v).toLocaleString("pt-BR");
   document.getElementById("goal-raised").textContent = brl(GOAL.raised);
   document.getElementById("goal-target").textContent = brl(GOAL.target);

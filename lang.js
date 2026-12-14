@@ -1,0 +1,28 @@
+// Idioma do site: um menu com o nome de cada idioma escrito nele mesmo (idioma não é país, então sem bandeira).
+// A escolha fica em localStorage "lang" e vale para todas as páginas.
+// Cada página escuta o evento "sitelang" para trocar os textos.
+(function () {
+  const LANGS = [["pt", "Português"], ["en", "English"], ["zh", "简体中文"]];
+  const saved = localStorage.getItem("lang");
+  const nav = (navigator.language || "pt").toLowerCase();
+  let cur = LANGS.some(l => l[0] === saved) ? saved
+    : nav.startsWith("pt") ? "pt" : nav.startsWith("zh") ? "zh" : "en";
+  window.SITE_LANG = cur;
+  window.HTML_LANG = { pt: "pt-BR", en: "en", zh: "zh-CN" };
+  const globe = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5S14.6 18.7 12 21.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5"/></svg>';
+  document.querySelectorAll(".lang").forEach(box => {
+    box.innerHTML = globe;
+    const sel = document.createElement("select");
+    sel.setAttribute("aria-label", "Idioma / Language / 语言");
+    for (const [v, n] of LANGS) sel.add(new Option(n, v));
+    sel.value = cur;
+    sel.addEventListener("change", () => {
+      cur = sel.value;
+      window.SITE_LANG = cur;
+      localStorage.setItem("lang", cur);
+      document.querySelectorAll(".lang select").forEach(s => { s.value = cur; });
+      document.dispatchEvent(new CustomEvent("sitelang", { detail: cur }));
+    });
+    box.appendChild(sel);
+  });
+})();

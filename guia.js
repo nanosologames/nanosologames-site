@@ -153,21 +153,19 @@ const EN = {
 
 const PT = {};
 document.querySelectorAll("[data-i18n]").forEach(el => { PT[el.dataset.i18n] = el.innerHTML; });
-let lang = localStorage.getItem("lang") || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en");
+let lang = window.SITE_LANG || "pt";
+const ZHD = typeof ZH !== "undefined" ? ZH : {};
 
 function applyLang() {
-  document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
-  document.title = lang === "en" ? "Island guide | Burnt Island" : "Guia da ilha | Burnt Island";
+  document.documentElement.lang = HTML_LANG[lang];
+  document.title = lang === "en" ? "Island guide | Burnt Island" : lang === "zh" ? (ZHD._title || "Island guide | Burnt Island") : "Guia da ilha | Burnt Island";
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const k = el.dataset.i18n;
-    el.innerHTML = (lang === "en" ? EN[k] : PT[k]) ?? PT[k];
+    el.innerHTML = (lang === "en" ? EN[k] : lang === "zh" ? ZHD[k] : PT[k]) ?? PT[k];
   });
-  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
-  const lg = document.getElementById("bi-logo"); lg.src = lg.dataset[lang];
+  const lg = document.getElementById("bi-logo"); lg.src = lg.dataset[lang] || lg.dataset.en;
 }
-document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
-  lang = b.dataset.lang; localStorage.setItem("lang", lang); applyLang();
-}));
+document.addEventListener("sitelang", e => { lang = e.detail; applyLang(); });
 
 document.getElementById("year").textContent = new Date().getFullYear();
 applyLang();

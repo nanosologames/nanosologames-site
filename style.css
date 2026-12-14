@@ -97,6 +97,34 @@ a { color: inherit; }
 .guide-cta { margin-top: 70px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 30px; padding: 26px 30px; border: 1px solid rgba(234,217,168,.25); border-radius: 6px; background: var(--ink-2); }
 .guide-cta p { margin: 0; max-width: 640px; font-size: 16px; }
 
+/* ---------- jogue a beta ---------- */
+.beta { background: var(--ink-2); padding: 80px 0; border-top: 1px solid rgba(234,217,168,.12); border-bottom: 1px solid rgba(234,217,168,.12); color: #e9dfc8; }
+.beta-in { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; }
+.beta-play p { font-size: 17px; max-width: 520px; margin: 0 0 30px; }
+.beta-more { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 28px; }
+.beta-more a { color: var(--cream); font-weight: 700; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(234,217,168,.4); padding-bottom: 2px; }
+.beta-more a:hover { color: var(--orange); border-color: var(--orange); }
+.goal { background: var(--white); color: var(--blue); border-radius: 10px; padding: 28px 28px 32px; box-shadow: 12px 12px 0 var(--orange); }
+.goal h3 { margin: 0 0 10px; font-weight: 900; font-size: 24px; line-height: 1.15; }
+.goal p { margin: 0 0 18px; font-size: 15px; color: #1b1b22; }
+.goal .cd-label { margin-bottom: 8px; }
+.goal-bar { height: 14px; border-radius: 7px; background: #e3e7f6; overflow: hidden; margin-bottom: 10px; }
+.goal-bar i { display: block; height: 100%; width: 0; background: var(--orange); border-radius: 7px; transition: width .8s; }
+.goal-num { font-size: 15px !important; margin-bottom: 22px !important; color: var(--blue) !important; }
+.goal-num b { font-weight: 900; font-size: 20px; }
+
+/* ---------- a história ---------- */
+.h-story .g-sec { max-width: 760px; }
+.h-story .g-sec p { font-size: 18px; line-height: 1.75; margin: 0 0 18px; color: #e9dfc8; }
+
+/* ---------- como jogar ---------- */
+.j-steps { max-width: 820px; }
+.j-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 10px; }
+.j-card { background: var(--ink-2); border: 1px solid rgba(234,217,168,.18); border-left: 4px solid var(--fire); border-radius: 6px; padding: 22px 24px 20px; }
+.j-card h3 { font-family: "Anton", sans-serif; font-weight: 400; color: var(--cream); font-size: 24px; letter-spacing: .02em; margin: 0 0 10px; }
+.j-card p { margin: 0; font-size: 15.5px; line-height: 1.65; color: #e9dfc8; }
+@media (max-width: 900px) { .j-grid { grid-template-columns: 1fr; } }
+
 /* ---------- apoie ---------- */
 .support { background: var(--blue); padding: 100px 0; position: relative; overflow: hidden; }
 .support::before { content: ""; position: absolute; right: -60px; top: -60px; width: 340px; height: 340px; background: radial-gradient(circle, rgba(255,255,255,.14) 2px, transparent 2.5px) 0 0 / 22px 22px; }
@@ -145,7 +173,7 @@ a { color: inherit; }
   .nav { gap: 14px; padding: 10px 16px; }
   .nav-links { display: none; }
   .lang { margin-left: auto; }
-  .pitch, .support-in, .about-in, .sup-cards { grid-template-columns: 1fr; gap: 40px; }
+  .pitch, .support-in, .about-in, .sup-cards, .beta-in { grid-template-columns: 1fr; gap: 40px; }
   .classes { grid-template-columns: repeat(2, 1fr); }
   .fauna { grid-template-columns: 1fr; }
   .fauna img { height: 260px; }

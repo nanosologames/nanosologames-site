@@ -10,7 +10,11 @@ const LINKS = {
   steam: "",
   apoiase: "https://apoia.se/nanosologames",   // apoio do público brasileiro (site em PT)
   kofi: "https://ko-fi.com/nanosologames", // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
+  // beta no navegador. Vazio = o botão fica "Em breve". Quando a beta abrir: "https://nanosologames.itch.io/burnt-island"
+  beta: "",
 };
+// Meta da seção "Jogue a beta" (em reais). Atualize "raised" à mão com o que já entrou.
+const GOAL = { target: 600, raised: 0 };
 const CAMPAIGN_START = new Date("2026-12-15T19:00:00-03:00");
 const CAMPAIGN_END = new Date("2027-01-22T23:59:00-03:00");
 
@@ -53,8 +57,16 @@ const EN = {
   "ai.p2": "We don't want to take anyone's job. If the game works out, we will hire artists to redo the art in a future update.",
   "foot.made": "Made in Brazil.",
   "soon": "coming soon",
+  "nav.play": "Play", "nav.story": "Story",
+  "beta.kicker": "Open beta", "beta.title": "Play the beta",
+  "beta.p": "Free, right in your computer's browser. Play solo against the bots or create an account to play online with friends and join ranked.",
+  "beta.btn": "Play now", "beta.soon": "Coming soon",
+  "beta.how": "How to play", "beta.story": "The story", "beta.guide": "Island guide",
+  "goal.kicker": "Enjoying the game?", "goal.title": "Help Burnt Island reach Steam",
+  "goal.p": "The beta is free and will stay free. If you liked it, any amount helps cover what has already been spent to take the game to Steam.",
+  "goal.of": "of", "goal.btn": "Support us on Ko-fi",
 };
-const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve" };
+const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve", "beta.soon": "Em breve" };
 
 const PT = {};
 document.querySelectorAll("[data-i18n]").forEach(el => { PT[el.dataset.i18n] = el.textContent; });
@@ -101,6 +113,17 @@ function setupSupport() {
     document.querySelector('[data-i18n="sup.p3"]').textContent =
       "No need to wait for the campaign. On Ko-fi you can help the studio right now, follow the behind-the-scenes devlog and join the closed tests of new versions.";
   }
+  // jogue a beta + meta
+  const beta = document.getElementById("btn-beta");
+  if (LINKS.beta) { beta.href = LINKS.beta; beta.target = "_blank"; beta.rel = "noopener"; beta.classList.remove("off"); }
+  else { beta.textContent = t("beta.soon"); beta.classList.add("off"); }
+  const gb = document.getElementById("btn-goal");
+  if (url) { gb.href = url; gb.target = "_blank"; gb.rel = "noopener"; gb.style.display = ""; } else gb.style.display = "none";
+  if (!useKofi) gb.textContent = t("goal.btn");
+  const brl = v => "R$ " + Number(v).toLocaleString("pt-BR");
+  document.getElementById("goal-raised").textContent = brl(GOAL.raised);
+  document.getElementById("goal-target").textContent = brl(GOAL.target);
+  document.getElementById("goal-fill").style.width = Math.min(100, GOAL.raised / GOAL.target * 100) + "%";
   const names = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", x: "X", steam: "Steam", catarse: "Catarse", apoiase: "Apoia.se", kofi: "Ko-fi" };
   const soc = document.getElementById("social");
   soc.innerHTML = "";

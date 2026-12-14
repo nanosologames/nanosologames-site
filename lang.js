@@ -3,9 +3,13 @@
 // Cada página escuta o evento "sitelang" para trocar os textos.
 (function () {
   const LANGS = [["pt", "Português"], ["en", "English"], ["zh", "简体中文"]];
+  const ok = v => LANGS.some(l => l[0] === v);
+  // link com idioma fixo (?lang=en, ou as pastas /en/, /zh/, /pt/ que mandam para cá): vale mais que a escolha salva
+  const param = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
+  if (ok(param)) localStorage.setItem("lang", param);
   const saved = localStorage.getItem("lang");
   const nav = (navigator.language || "pt").toLowerCase();
-  let cur = LANGS.some(l => l[0] === saved) ? saved
+  let cur = ok(saved) ? saved
     : nav.startsWith("pt") ? "pt" : nav.startsWith("zh") ? "zh" : "en";
   window.SITE_LANG = cur;
   window.HTML_LANG = { pt: "pt-BR", en: "en", zh: "zh-CN" };
@@ -20,6 +24,9 @@
       cur = sel.value;
       window.SITE_LANG = cur;
       localStorage.setItem("lang", cur);
+      if (param) { // troca de idioma no menu: o ?lang= do endereço acompanha, para recarregar não voltar ao antigo
+        const u = new URL(location.href); u.searchParams.set("lang", cur); history.replaceState(null, "", u);
+      }
       document.querySelectorAll(".lang select").forEach(s => { s.value = cur; });
       document.dispatchEvent(new CustomEvent("sitelang", { detail: cur }));
     });

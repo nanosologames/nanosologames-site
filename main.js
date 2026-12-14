@@ -11,7 +11,7 @@ const LINKS = {
   apoiase: "https://apoia.se/nanosologames",   // apoio do público brasileiro (site em PT)
   kofi: "https://ko-fi.com/nanosologames", // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
   // beta no navegador. Vazio = o botão fica "Em breve". Quando a beta abrir: "https://nanosologames.itch.io/burnt-island"
-  beta: "https://nanosologames.itch.io/burnt-island",
+  beta: "beta.html", // página da beta do site (ela leva ao jogo no itch: https://nanosologames.itch.io/burnt-island)
 };
 // Meta da seção "Jogue a beta" (em reais). Atualize "raised" à mão com o que já entrou.
 const GOAL = { target: 600, raised: 0 };
@@ -126,7 +126,11 @@ function setupSupport() {
   }
   // jogue a beta + meta
   const beta = document.getElementById("btn-beta");
-  if (LINKS.beta) { beta.href = LINKS.beta; beta.target = "_blank"; beta.rel = "noopener"; beta.classList.remove("off"); }
+  if (LINKS.beta) {
+    beta.href = LINKS.beta;
+    if (/^https?:/.test(LINKS.beta)) { beta.target = "_blank"; beta.rel = "noopener"; }
+    beta.classList.remove("off");
+  }
   else { beta.textContent = t("beta.soon"); beta.classList.add("off"); }
   const gb = document.getElementById("btn-goal");
   if (url) { gb.href = url; gb.target = "_blank"; gb.rel = "noopener"; gb.style.display = ""; } else gb.style.display = "none";

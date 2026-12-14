@@ -34,14 +34,13 @@
   });
 
   // botão flutuante "Jogar a beta" em todas as páginas; some quando a seção da beta (#jogar) está na tela
-  const BETA = "https://nanosologames.itch.io/burnt-island";
+  // leva para a página da beta (beta.html); na própria página da beta ele não aparece
   const FB_TXT = { pt: "Jogar a beta", en: "Play the beta", zh: "试玩测试版" };
   const addFloat = () => {
+    if (document.body.classList.contains("beta-page")) return;
     const a = document.createElement("a");
     a.className = "float-beta";
-    a.href = BETA;
-    a.target = "_blank";
-    a.rel = "noopener";
+    a.href = "beta.html";
     const play = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>';
     const paint = () => { a.innerHTML = play + "<span>" + FB_TXT[window.SITE_LANG || "pt"] + "</span>"; };
     paint();

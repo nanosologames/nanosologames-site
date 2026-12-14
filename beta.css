@@ -1,0 +1,21 @@
+/* ---------- Página da beta ---------- */
+.b-hero { position: relative; padding: 80px 0 90px; color: #e9dfc8; text-align: center; background:
+  linear-gradient(180deg, rgba(13,11,9,.45) 0%, rgba(13,11,9,.7) 60%, var(--ink) 100%),
+  url("img/hero-burnt.jpg") 70% 30% / cover no-repeat; }
+.b-hero-in { display: flex; flex-direction: column; align-items: center; }
+.b-hero .bi-h2 { font-size: clamp(46px, 7vw, 88px); margin-bottom: 16px; }
+.b-hero .g-lead { margin: 0 auto 34px; max-width: 640px; }
+.b-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
+
+.b-clips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.b-clip { margin: 0; background: var(--ink-2); border: 1px solid rgba(234,217,168,.14); border-radius: 8px; overflow: hidden; }
+.b-clip video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+.b-clip figcaption { padding: 16px 18px 18px; font-size: 15px; line-height: 1.55; }
+.b-clip figcaption b { display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-size: 17px; margin-bottom: 4px; }
+
+.b-steps { max-width: 760px; }
+.b-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.b-video { position: relative; aspect-ratio: 16 / 9; max-width: 900px; border-radius: 8px; overflow: hidden; background: #000; }
+.b-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+@media (max-width: 900px) { .b-clips { grid-template-columns: 1fr; } }

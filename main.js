@@ -28,7 +28,7 @@ const EN = {
   "hero.lead": "Games made by one person, with a lot of stubbornness and the wish to play together with a lot of people. The first one is on its way.",
   "hero.cta": "Meet Burnt Island",
   "bi.tag": "In development",
-  "bi.lead": "A card battle royale with survival elements. Build your arsenal from what you find, combine items and use mechanics you will not find anywhere else. Sixteen go in, only one comes out.",
+  "bi.lead": "A card battle royale with survival elements. Build your arsenal from what you find, combine items and use mechanics you will not find anywhere else. 16 players, and only one will survive.",
   "bi.support": "Back it on Catarse", "bi.trailer": "Watch the trailer",
   "how.title": "Every match is a new island",
   "how.1t": "Pick your survivor.", "how.1": "Each class has an edge and a price to pay.",

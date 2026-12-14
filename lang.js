@@ -32,4 +32,31 @@
     });
     box.appendChild(sel);
   });
+
+  // botão flutuante "Jogar a beta" em todas as páginas; some quando a seção da beta (#jogar) está na tela
+  const BETA = "https://nanosologames.itch.io/burnt-island";
+  const FB_TXT = { pt: "Jogar a beta", en: "Play the beta", zh: "试玩测试版" };
+  const addFloat = () => {
+    const a = document.createElement("a");
+    a.className = "float-beta";
+    a.href = BETA;
+    a.target = "_blank";
+    a.rel = "noopener";
+    const play = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>';
+    const paint = () => { a.innerHTML = play + "<span>" + FB_TXT[window.SITE_LANG || "pt"] + "</span>"; };
+    paint();
+    document.addEventListener("sitelang", paint);
+    document.body.appendChild(a);
+    const sec = document.getElementById("jogar");
+    if (sec) {
+      const check = () => {
+        const r = sec.getBoundingClientRect();
+        a.classList.toggle("hide", r.top < innerHeight * 0.75 && r.bottom > innerHeight * 0.25);
+      };
+      addEventListener("scroll", check, { passive: true });
+      addEventListener("resize", check);
+      check();
+    }
+  };
+  if (document.body) addFloat(); else document.addEventListener("DOMContentLoaded", addFloat);
 })();

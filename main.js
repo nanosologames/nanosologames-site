@@ -68,7 +68,14 @@ const EN = {
   "st.p": "The soil no longer grows food, clean water is gone and money buys almost nothing. Those who could locked themselves behind walls. Outside, all that is left is a TV show: sixteen people on a burning island, and whoever gets out alive secures their family's life.",
   "st.btn": "Read the story",
   "goal.of": "of", "goal.btn": "Support us on Ko-fi",
-  "goal.note": "Burnt Island's current art was generated with artificial intelligence. Every amount above the goal goes to hiring artists and illustrators, who will redo the game's art while keeping today's look.",
+  "goal.note": "Burnt Island's current art was generated with artificial intelligence. Every amount above the goal goes to hiring artists and illustrators, who will redo the game's art while keeping today's look, and animators and visual effects artists, to give the game new animations.",
+  "fut.kicker": "Where we want to go", "fut.title": "A game for the whole world to play and compete in",
+  "fut.p": "Burnt Island was born as a new way to play battle royale: with cards, reading the island and making decisions, instead of aim and reflexes. We want to take this idea far. The plan is to make it a competitive game, played all over the world, with fair ranked play and matches anyone can follow.",
+  "fut.1t": "Online tournaments", "fut.1": "Championships open to the community, from anywhere.",
+  "fut.2t": "Regional tournaments", "fut.2": "Competitions by region and by country, to find the best players in each place.",
+  "fut.3t": "Global tournaments", "fut.3": "The best of each region face to face, for the world title.",
+  "fut.4t": "In-person tournaments", "fut.4": "Live events with an audience, to watch the island burn up close.",
+  "fut.note": "It is a long road. Everyone who plays, shares and supports helps us get there.",
 };
 const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve", "beta.soon": "Em breve" };
 

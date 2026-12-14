@@ -130,6 +130,17 @@ a { color: inherit; }
 .j-card p { margin: 0; font-size: 15.5px; line-height: 1.65; color: #e9dfc8; }
 @media (max-width: 900px) { .j-grid { grid-template-columns: 1fr; } }
 
+/* ---------- aonde queremos chegar ---------- */
+.future { background: var(--ink-2); padding: 100px 0; color: #e9dfc8; border-top: 1px solid rgba(234,217,168,.12); }
+.future-lead { max-width: 780px; font-size: 18px; line-height: 1.7; margin: 0 0 40px; }
+.future-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.future-grid article { background: var(--ink); border: 1px solid rgba(234,217,168,.18); border-top: 4px solid var(--gold); border-radius: 6px; padding: 22px 22px 18px; }
+.future-grid h3 { font-family: "Anton", sans-serif; font-weight: 400; color: var(--cream); font-size: 24px; letter-spacing: .02em; margin: 0 0 8px; }
+.future-grid p { margin: 0; font-size: 15px; line-height: 1.6; }
+.future-note { margin: 34px 0 0; font-size: 15px; color: var(--muted); }
+@media (max-width: 900px) { .future-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .future-grid { grid-template-columns: 1fr; } }
+
 /* ---------- apoie ---------- */
 .support { background: var(--blue); padding: 100px 0; position: relative; overflow: hidden; }
 .support::before { content: ""; position: absolute; right: -60px; top: -60px; width: 340px; height: 340px; background: radial-gradient(circle, rgba(255,255,255,.14) 2px, transparent 2.5px) 0 0 / 22px 22px; }

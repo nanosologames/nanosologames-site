@@ -3,7 +3,7 @@
 // ------------------------------------------------------------------
 const LINKS = {
   catarse: "https://catarse.com.br/burntisland",          // página da campanha no Catarse
-  trailer: "https://www.youtube.com/watch?v=A9dT4ZhSRIQ",          // link do trailer no YouTube (https://www.youtube.com/watch?v=...)
+  trailer: "https://www.youtube.com/watch?v=YeSf0S08aJU",          // link do trailer no YouTube (https://www.youtube.com/watch?v=...)
   youtube: "https://www.youtube.com/@nanosologames",          // canal da Nano Solo Games
   instagram: "https://www.instagram.com/nanosologames/",
   tiktok: "https://www.tiktok.com/@nanosologames",
@@ -11,7 +11,7 @@ const LINKS = {
   apoiase: "https://apoia.se/nanosologames",   // apoio do público brasileiro (site em PT)
   kofi: "https://ko-fi.com/nanosologames", // apoio do público de fora (site em EN). Vazio = o EN mostra o Apoia.se
   // beta no navegador. Vazio = o botão fica "Em breve". Quando a beta abrir: "https://nanosologames.itch.io/burnt-island"
-  beta: "",
+  beta: "https://nanosologames.itch.io/burnt-island",
 };
 // Meta da seção "Jogue a beta" (em reais). Atualize "raised" à mão com o que já entrou.
 const GOAL = { target: 600, raised: 0 };

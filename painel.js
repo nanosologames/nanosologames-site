@@ -3,7 +3,7 @@
 (function () {
   const $ = id => document.getElementById(id);
   let ses = JSON.parse(sessionStorage.getItem("pn_ses") || "null");
-  let tab = "novas";
+  let tab = "aguardando";
   const CLS = RV.CLS.pt;
 
   const save = s => { ses = s; if (s) sessionStorage.setItem("pn_ses", JSON.stringify(s)); else sessionStorage.removeItem("pn_ses"); };
@@ -50,7 +50,10 @@
     if (r.flagged) add("Liberar mesmo assim", "ok", () => set({ p_flagged: false, p_approved: true }));
     if (r.hidden) add("Mostrar de novo", "ok", () => set({ p_hidden: false }));
     else add(r.show_public && !r.approved ? "Recusar" : "Esconder", "hide", () => set({ p_hidden: true }));
-    add(r.featured ? "Tirar destaque" : "★ Destacar", "star", () => set({ p_featured: !r.featured }));
+    // destacar só faz sentido no que vai para o site (aprovada e pública); tirar o destaque, sempre
+    if (r.featured) add("Tirar destaque", "star", () => set({ p_featured: false }));
+    else if (r.show_public && r.approved && !r.flagged && !r.hidden) add("★ Destacar", "star", () => set({ p_featured: true }));
+    else if (r.show_public && !r.approved && !r.flagged) add("Aprovar e destacar", "star", () => set({ p_approved: true, p_featured: true }));
     const box = el.querySelector(".pn-reply");
     add(r.reply ? "Editar resposta" : "Responder", "", () => { box.hidden = false; box.querySelector("textarea").value = r.reply || ""; box.querySelector("textarea").focus(); });
     if (r.reply) add("Apagar resposta", "", () => set({ p_reply: "" }));

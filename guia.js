@@ -36,7 +36,7 @@ const EN = {
   "v.r3t": "Poison:", "v.r3": "a snake, spider or scorpion bite drains health for a while. The antidote stops it at once.",
 
   "i.title": "Items",
-  "i.intro": "Everything you find on the island is a card. Your pocket has 5 slots; big items take 2. Weapons can show up damaged: 30% less damage.",
+  "i.intro": "Everything you find on the island is a card. Your pocket has 4 slots; big items take 2. Weapons can show up damaged: 30% less damage.",
   "i.cat.gun": "Firearms", "i.cat.melee": "Melee and throwables", "i.cat.med": "Healing, food and water", "i.cat.gear": "Protection and bags", "i.cat.trophy": "Animal trophies",
   "t.dmg28": "28 damage", "t.dmg42": "42 damage", "t.dmg12": "12 damage", "t.dmg17": "17 damage", "t.dmg11": "11 damage", "t.dmg30": "30 damage",
   "t.mag3": "3 in the magazine", "t.mag2": "2 in the magazine", "t.red": "red ammo", "t.blue": "blue ammo", "t.size2": "2 slots",

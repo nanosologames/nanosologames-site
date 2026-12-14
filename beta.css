@@ -7,7 +7,9 @@
 .b-hero .g-lead { margin: 0 auto 34px; max-width: 640px; }
 .b-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
 
-.b-clips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+/* três por linha; a última linha incompleta fica centralizada */
+.b-clips { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.b-clips > .b-clip { flex: 0 1 calc((100% - 40px) / 3); }
 .b-clip { margin: 0; background: var(--ink-2); border: 1px solid rgba(234,217,168,.14); border-radius: 8px; overflow: hidden; }
 .b-clip video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
 .b-clip figcaption { padding: 16px 18px 18px; font-size: 15px; line-height: 1.55; }
@@ -18,4 +20,4 @@
 .b-video { position: relative; aspect-ratio: 16 / 9; max-width: 900px; border-radius: 8px; overflow: hidden; background: #000; }
 .b-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-@media (max-width: 900px) { .b-clips { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .b-clips > .b-clip { flex-basis: 100%; } }

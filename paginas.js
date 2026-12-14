@@ -7,7 +7,7 @@ const EN = {
 
   // A história
   "h.title": "The story",
-  "h.lead": "Why sixteen people agree to step onto an island that is on fire.",
+  "h.lead": "Why sixteen people agree to enter Burnt Island.",
   "h.1t": "The world after the collapse",
   "h.1a": "There was no bomb and no invasion. The planet wore out slowly, until it could not take any more. The soil turned poor and almost nothing grows in it. The air weighs on your lungs. Clean water became rare, and nobody dares to drink what still comes out of the tap.",
   "h.1b": "Money still exists, but it buys almost nothing. A full month of work does not pay for a week of food. Those who plant do not harvest, and those who work do not eat.",

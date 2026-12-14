@@ -112,6 +112,9 @@ a { color: inherit; }
 .goal-bar i { display: block; height: 100%; width: 0; background: var(--orange); border-radius: 7px; transition: width .8s; }
 .goal-num { font-size: 15px !important; margin-bottom: 22px !important; color: var(--blue) !important; }
 .goal-num b { font-weight: 900; font-size: 20px; }
+.btn-big { font-size: 28px; padding: 22px 54px; letter-spacing: .18em; }
+.goal-note { margin-top: 44px !important; margin-bottom: 0; font-size: 13.5px; line-height: 1.6; color: var(--muted); max-width: 1160px; border-top: 1px solid rgba(234,217,168,.12); padding-top: 18px; }
+@media (max-width: 480px) { .btn-big { font-size: 22px; padding: 18px 34px; } }
 
 /* ---------- a história ---------- */
 .h-story .g-sec { max-width: 760px; }

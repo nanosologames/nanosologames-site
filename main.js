@@ -65,6 +65,7 @@ const EN = {
   "goal.kicker": "Enjoying the game?", "goal.title": "Help Burnt Island reach Steam",
   "goal.p": "The beta is free and will stay free. If you liked it, any amount helps cover what has already been spent to take the game to Steam.",
   "goal.of": "of", "goal.btn": "Support us on Ko-fi",
+  "goal.note": "Burnt Island's current art was generated with artificial intelligence. Every amount above the goal goes to hiring artists and illustrators, who will redo the game's art while keeping today's look.",
 };
 const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve", "beta.soon": "Em breve" };
 

@@ -113,7 +113,7 @@ a { color: inherit; }
 .goal-num { font-size: 15px !important; margin-bottom: 22px !important; color: var(--blue) !important; }
 .goal-num b { font-weight: 900; font-size: 20px; }
 .btn-big { font-size: 28px; padding: 22px 54px; letter-spacing: .18em; }
-.goal-note { margin-top: 44px !important; margin-bottom: 0; font-size: 13.5px; line-height: 1.6; color: var(--muted); max-width: 1160px; border-top: 1px solid rgba(234,217,168,.12); padding-top: 18px; }
+.beta-play .goal-note { margin: 18px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); max-width: 470px; }
 @media (max-width: 480px) { .btn-big { font-size: 22px; padding: 18px 34px; } }
 
 /* ---------- a história ---------- */
@@ -133,7 +133,7 @@ a { color: inherit; }
 /* ---------- aonde queremos chegar ---------- */
 .future { background: var(--ink-2); padding: 100px 0; color: #e9dfc8; border-top: 1px solid rgba(234,217,168,.12); }
 .future-lead { max-width: 780px; font-size: 18px; line-height: 1.7; margin: 0 0 40px; }
-.future-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.future-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .future-grid article { background: var(--ink); border: 1px solid rgba(234,217,168,.18); border-top: 4px solid var(--gold); border-radius: 6px; padding: 22px 22px 18px; }
 .future-grid h3 { font-family: "Anton", sans-serif; font-weight: 400; color: var(--cream); font-size: 24px; letter-spacing: .02em; margin: 0 0 8px; }
 .future-grid p { margin: 0; font-size: 15px; line-height: 1.6; }

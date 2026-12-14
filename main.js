@@ -73,8 +73,7 @@ const EN = {
   "fut.p": "Burnt Island was born as a new way to play battle royale: with cards, reading the island and making decisions, instead of aim and reflexes. We want to take this idea far. The plan is to make it a competitive game, played all over the world, with fair ranked play and matches anyone can follow.",
   "fut.1t": "Online tournaments", "fut.1": "Championships open to the community, from anywhere.",
   "fut.2t": "Regional tournaments", "fut.2": "Competitions by region and by country, to find the best players in each place.",
-  "fut.3t": "Global tournaments", "fut.3": "The best of each region face to face, for the world title.",
-  "fut.4t": "In-person tournaments", "fut.4": "Live events with an audience, to watch the island burn up close.",
+  "fut.3t": "Global in-person tournaments", "fut.3": "The best of each region face to face, at a live event with an audience, for the world title.",
   "fut.note": "It is a long road. Everyone who plays, shares and supports helps us get there.",
 };
 const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve", "beta.soon": "Em breve" };

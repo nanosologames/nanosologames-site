@@ -53,6 +53,14 @@
 .rv-pick-cls img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 3px solid #5a4028; opacity: .55; transition: opacity .15s, border-color .15s; }
 .rv-pick-cls button.on { color: var(--cream); }
 .rv-pick-cls button.on img { opacity: 1; border-color: var(--orange); }
+.rv-cc { position: relative; }
+.rv-cc-flag { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); line-height: 0; pointer-events: none; }
+.rv-cc-flag .rv-flag { width: 22px; height: 16px; }
+.rv-cc input { padding-left: 44px; }
+.rv-cc-list { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); max-height: 260px; overflow-y: auto; margin: 0; padding: 6px 0; list-style: none; background: #16120e; border: 1px solid #7a5530; border-radius: 6px; box-shadow: 0 12px 30px rgba(0,0,0,.6); }
+.rv-cc-list li { display: flex; align-items: center; gap: 10px; padding: 8px 12px; cursor: pointer; font-size: 14.5px; color: var(--cream); }
+.rv-cc-list li .rv-flag { width: 22px; height: 16px; }
+.rv-cc-list li.on, .rv-cc-list li:hover { background: rgba(246,140,18,.15); }
 .rv-f-send { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 22px; }
 .rv-f-msg { font-size: 14px; color: var(--cream); }
 .rv-f-msg.err { color: #ff9a7a; }

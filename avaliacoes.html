@@ -86,7 +86,11 @@
     </div>
     <div>
       <label for="rv-f-country" data-i18n="rv.f.country">Seu país</label>
-      <select id="rv-f-country"></select>
+      <div class="rv-cc">
+        <span class="rv-cc-flag" id="rv-f-flag"></span>
+        <input id="rv-f-country" autocomplete="off" maxlength="60" role="combobox" aria-autocomplete="list" aria-controls="rv-f-clist">
+        <ul class="rv-cc-list" id="rv-f-clist" role="listbox" hidden></ul>
+      </div>
     </div>
   </div>
 

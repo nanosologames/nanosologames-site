@@ -120,14 +120,88 @@ const RV_COUNTRIES = ["BR", "PT", "US", "CA", "MX", "AR", "CL", "CO", "PE", "UY"
       b.addEventListener("click", () => { fCls = fCls === c ? "" : c; paintForm(); });
       box.appendChild(b);
     });
-    const sel = $("rv-f-country");
-    const keep = sel.value || (navigator.language.split("-")[1] || "").toUpperCase();
-    sel.innerHTML = "";
-    sel.add(new Option(msg().pick, ""));
-    RV_COUNTRIES.map(cc => [cc, RV.countryName(cc)]).sort((a, b) => a[1].localeCompare(b[1]))
-      .forEach(([cc, n]) => sel.add(new Option(n, cc)));
-    sel.value = RV_COUNTRIES.includes(keep) ? keep : "";
+    // país: digita e aparecem as sugestões com a bandeira
+    if (fCountry === null) {
+      const g = (navigator.language.split("-")[1] || "").toUpperCase();
+      fCountry = allCountries().some(c => c[0] === g) ? g : "";
+    }
+    $("rv-f-country").placeholder = msg().pick;
+    $("rv-f-country").value = fCountry ? RV.countryName(fCountry) : "";
+    $("rv-f-flag").innerHTML = RV.flag(fCountry);
   }
+
+  // todos os países que o navegador conhece, no idioma do site (e em inglês, para achar digitando)
+  let ccCache = {};
+  const fold = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  function allCountries() {
+    const lg = RV.lang();
+    if (ccCache[lg]) return ccCache[lg];
+    // fora: grupos, códigos especiais e países que não existem mais (Alemanha Oriental, URSS...)
+    const skip = ["EU", "EZ", "UN", "QO", "XA", "XB", "ZZ", "AC", "CP", "DG", "EA", "IC", "TA", "XK",
+      "AN", "BU", "CS", "DD", "DY", "FX", "HV", "NH", "NT", "RH", "SU", "TP", "VD", "YD", "YU", "ZR", "UK", "QU"];
+    let dn, en;
+    try { dn = new Intl.DisplayNames([window.HTML_LANG[lg]], { type: "region", fallback: "none" }); en = new Intl.DisplayNames(["en"], { type: "region", fallback: "none" }); }
+    catch (e) { return (ccCache[lg] = RV_COUNTRIES.map(c => [c, c, c])); }
+    const out = [];
+    for (let a = 65; a <= 90; a++) for (let b = 65; b <= 90; b++) {
+      const c = String.fromCharCode(a, b);
+      if (skip.includes(c)) continue;
+      const n = dn.of(c);
+      if (n && n !== c && !out.some(o => o[1] === n)) out.push([c, n, en.of(c) || n]);
+    }
+    out.sort((x, y) => x[1].localeCompare(y[1], window.HTML_LANG[lg]));
+    return (ccCache[lg] = out);
+  }
+  let fCountry = null, ccSel = -1, ccShown = [];
+  function ccSuggest() {
+    const q = fold($("rv-f-country").value.trim());
+    const list = $("rv-f-clist");
+    if (!q) { list.hidden = true; ccShown = []; return; }
+    const all = allCountries();
+    const starts = all.filter(c => fold(c[1]).startsWith(q) || fold(c[2]).startsWith(q));
+    const has = all.filter(c => !starts.includes(c) && (fold(c[1]).includes(q) || fold(c[2]).includes(q)));
+    ccShown = starts.concat(has).slice(0, 8);
+    ccSel = ccShown.length ? 0 : -1;
+    list.innerHTML = "";
+    ccShown.forEach((c, i) => {
+      const li = document.createElement("li");
+      li.setAttribute("role", "option");
+      li.className = i === ccSel ? "on" : "";
+      li.innerHTML = RV.flag(c[0]) + RV.esc(c[1]);
+      li.addEventListener("mousedown", e => { e.preventDefault(); ccPick(c[0]); });
+      list.appendChild(li);
+    });
+    list.hidden = !ccShown.length;
+  }
+  function ccPick(code) {
+    fCountry = code;
+    $("rv-f-country").value = code ? RV.countryName(code) : "";
+    $("rv-f-flag").innerHTML = RV.flag(code);
+    $("rv-f-clist").hidden = true;
+  }
+  $("rv-f-country").addEventListener("input", () => { fCountry = ""; $("rv-f-flag").innerHTML = ""; ccSuggest(); });
+  $("rv-f-country").addEventListener("focus", () => { if (!fCountry) ccSuggest(); else $("rv-f-country").select(); });
+  $("rv-f-country").addEventListener("blur", () => {
+    $("rv-f-clist").hidden = true;
+    // digitou o nome inteiro sem clicar na sugestão: vale também
+    if (!fCountry) {
+      const q = fold($("rv-f-country").value.trim());
+      const hit = allCountries().find(c => fold(c[1]) === q || fold(c[2]) === q);
+      if (hit) ccPick(hit[0]); else if (!q) ccPick("");
+    }
+  });
+  $("rv-f-country").addEventListener("keydown", e => {
+    const list = $("rv-f-clist");
+    if (list.hidden || !ccShown.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      ccSel = (ccSel + (e.key === "ArrowDown" ? 1 : -1) + ccShown.length) % ccShown.length;
+      [...list.children].forEach((li, i) => li.classList.toggle("on", i === ccSel));
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      if (ccSel >= 0) ccPick(ccShown[ccSel][0]);
+    } else if (e.key === "Escape") list.hidden = true;
+  });
   $("rv-f-stars").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { fStars = Number(b.dataset.v); paintForm(); }));
   $("rv-open").addEventListener("click", () => {
     $("rv-form").hidden = false;
@@ -144,7 +218,7 @@ const RV_COUNTRIES = ["BR", "PT", "US", "CA", "MX", "AR", "CL", "CO", "PE", "UY"
     m.textContent = msg().sending;
     try {
       await RV.rpc("submit_site_review", { p_stars: fStars, p_text: text, p_name: $("rv-f-name").value.trim() || null,
-        p_country: $("rv-f-country").value || null, p_cls: fCls || null, p_lang: RV.lang() });
+        p_country: fCountry || null, p_cls: fCls || null, p_lang: RV.lang() });
       m.textContent = msg().sent;
       $("rv-f-text").value = "";
       fStars = 0; paintForm();

@@ -37,6 +37,8 @@
 
 /* formulário pelo site */
 .rv-write { text-align: center; margin: 26px 0 0; }
+.rv-how { margin: 26px auto 0; max-width: 760px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 24px; padding: 18px 24px; background: #16120e; border: 2px solid #7a5530; border-radius: 10px; text-align: center; }
+.rv-how p { margin: 0; flex: 1 1 380px; color: var(--cream); font-size: 15px; }
 .rv-form { margin: 26px auto 10px; max-width: 760px; background: #16120e; border: 2px solid #7a5530; border-radius: 10px; padding: 26px 28px; }
 .rv-form .bi-h2 { margin: 0 0 6px; }
 .rv-f-note { color: var(--muted); font-size: 14px; margin: 0 0 18px; }

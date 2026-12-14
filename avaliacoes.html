@@ -44,7 +44,7 @@
     <a class="g-back" href="index.html" data-i18n="g.back">← Voltar para o início</a>
     <img class="g-logo" id="bi-logo" src="img/logo-burnt-pt.png" data-pt="img/logo-burnt-pt.png" data-en="img/logo-burnt-en.png" alt="Burnt Island">
     <h1 class="bi-h2" data-i18n="rv.title">Avaliações</h1>
-    <p class="g-lead" data-i18n="rv.lead">O que dizem os sobreviventes que já pisaram na ilha, escrito no fim de uma partida ou aqui mesmo, por quem jogou.</p>
+    <p class="g-lead" data-i18n="rv.lead">O que dizem os sobreviventes que já pisaram na ilha, escrito no fim de uma partida por quem jogou.</p>
   </div>
 </section>
 
@@ -60,45 +60,10 @@
   <div class="rv-bars" id="rv-bars"></div>
 </section>
 
-<div class="rv-write">
-  <button class="btn btn-orange" id="rv-open" data-i18n="rv.write">Escrever uma avaliação</button>
+<div class="rv-how">
+  <p data-i18n="rv.how">Quer avaliar? Jogue uma partida da beta com uma conta. No fim dela você conta o que achou, e a avaliação pode aparecer aqui. Assim só avalia quem jogou de verdade.</p>
+  <a class="btn btn-orange" href="beta.html" data-i18n="rv.cta.btn">Jogar a beta</a>
 </div>
-
-<form class="rv-form" id="rv-form" hidden>
-  <h2 class="bi-h2" data-i18n="rv.f.title">Conte como foi</h2>
-  <p class="rv-f-note" data-i18n="rv.f.note">Jogou Burnt Island? Deixe sua avaliação. Ela aparece aqui depois que o estúdio der uma olhada.</p>
-
-  <label data-i18n="rv.f.stars">Sua nota</label>
-  <div class="rv-pick-stars" id="rv-f-stars">
-    <button type="button" data-v="1">★</button><button type="button" data-v="2">★</button><button type="button" data-v="3">★</button><button type="button" data-v="4">★</button><button type="button" data-v="5">★</button>
-  </div>
-
-  <label data-i18n="rv.f.cls">Com quem você jogou</label>
-  <div class="rv-pick-cls" id="rv-f-cls"></div>
-
-  <label for="rv-f-text" data-i18n="rv.f.text">Sua avaliação</label>
-  <textarea id="rv-f-text" maxlength="1000" rows="4"></textarea>
-
-  <div class="rv-f-row">
-    <div>
-      <label for="rv-f-name" data-i18n="rv.f.name">Seu nome ou apelido (opcional)</label>
-      <input id="rv-f-name" maxlength="60">
-    </div>
-    <div>
-      <label for="rv-f-country" data-i18n="rv.f.country">Seu país</label>
-      <div class="rv-cc">
-        <span class="rv-cc-flag" id="rv-f-flag"></span>
-        <input id="rv-f-country" autocomplete="off" maxlength="60" role="combobox" aria-autocomplete="list" aria-controls="rv-f-clist">
-        <ul class="rv-cc-list" id="rv-f-clist" role="listbox" hidden></ul>
-      </div>
-    </div>
-  </div>
-
-  <div class="rv-f-send">
-    <button class="btn btn-fire" type="submit" id="rv-f-send" data-i18n="rv.f.send">Enviar avaliação</button>
-    <span class="rv-f-msg" id="rv-f-msg"></span>
-  </div>
-</form>
 
 <div class="rv-filters" id="rv-filters" hidden>
   <button class="rv-chip on" data-stars="" data-i18n="rv.all">Todas</button>

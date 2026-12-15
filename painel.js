@@ -47,6 +47,8 @@
     const add = (txt, cls, fn) => { const b = document.createElement("button"); b.textContent = txt; if (cls) b.className = cls; b.addEventListener("click", fn); acts.appendChild(b); };
     const set = async p => { try { await call("admin_set_review", Object.assign({ p_id: r.id }, p)); load(); } catch (e) { alert(e.message); } };
     if (r.show_public && !r.approved && !r.flagged) add("Aprovar", "ok", () => set({ p_approved: true }));
+    // privada (quem jogou sem conta ou não marcou "mostrar no site"): o estúdio pode publicar mesmo assim
+    if (!r.show_public && !r.flagged && r.stars) add("Publicar no site", "ok", () => set({ p_public: true, p_approved: true, p_hidden: false }));
     if (r.flagged) add("Liberar mesmo assim", "ok", () => set({ p_flagged: false, p_approved: true }));
     if (r.hidden) add("Mostrar de novo", "ok", () => set({ p_hidden: false }));
     else add(r.show_public && !r.approved ? "Recusar" : "Esconder", "hide", () => set({ p_hidden: true }));

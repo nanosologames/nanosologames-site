@@ -5,6 +5,7 @@
 .b-hero-in { display: flex; flex-direction: column; align-items: center; }
 .b-hero .bi-h2 { font-size: clamp(46px, 7vw, 88px); margin-bottom: 16px; }
 .b-hero .g-lead { margin: 0 auto 34px; max-width: 640px; }
+.b-aviso { margin: -10px auto 28px; max-width: 560px; padding: 14px 20px; border: 1px solid var(--gold); border-radius: 8px; background: rgba(13,11,9,.78); color: #f3e7c9; font-size: 16px; line-height: 1.5; }
 .b-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
 
 /* três por linha; a última linha incompleta fica centralizada */

@@ -48,6 +48,7 @@
     <p class="g-lead" data-i18n="j.lead">Primeiro o básico para a sua primeira partida. Depois, para quem quer ir fundo, a lógica da ilha: o que cada som, cada lugar e cada pista estão te contando.</p>
     <nav class="g-toc">
       <a href="#basico" data-i18n="j.toc.1">O básico</a>
+      <a href="#mapa" data-i18n="j.toc.3">Ler o mapa</a>
       <a href="#logica" data-i18n="j.toc.2">A lógica da ilha</a>
     </nav>
   </div>
@@ -69,6 +70,52 @@
   </ol>
 </section>
 
+<!-- LER O MAPA -->
+<section class="g-sec" id="mapa">
+  <h2 class="bi-h2" data-i18n="j.m.title">Ler o mapa</h2>
+  <p class="g-intro" data-i18n="j.m.intro">Cada símbolo no mapa conta alguma coisa. Passe o mouse ou toque num símbolo para ver de perto o que ele quer dizer.</p>
+  <ul class="ml-legend">
+    <li data-k="voce"><canvas></canvas><div><b data-i18n="j.m.voce.t">Você</b><span data-i18n="j.m.voce.s">onde você está agora</span></div></li>
+    <li data-k="destino"><canvas></canvas><div><b data-i18n="j.m.destino.t">Destinos</b><span data-i18n="j.m.destino.s">para onde dá para ir nesta rodada</span></div></li>
+    <li data-k="visitado"><canvas></canvas><div><b data-i18n="j.m.visitado.t">Lugar conhecido</b><span data-i18n="j.m.visitado.s">onde você já passou</span></div></li>
+    <li data-k="tiro"><canvas></canvas><div><b data-i18n="j.m.tiro.t">Tiros</b><span data-i18n="j.m.tiro.s">alguém atirou ali na última rodada</span></div></li>
+    <li data-k="pista"><canvas></canvas><div><b data-i18n="j.m.pista.t">Pista</b><span data-i18n="j.m.pista.s">para onde leva uma pista sua</span></div></li>
+  </ul>
+  <div class="ml-tabs" role="group">
+    <button type="button" data-i18n="j.m.tab.solo">Partida normal</button>
+    <button type="button" data-i18n="j.m.tab.duo">Modo dupla</button>
+  </div>
+  <div class="ml" id="ml">
+    <div class="ml-mapbox"><canvas id="ml-map" aria-label="Mapa de exemplo com os símbolos"></canvas></div>
+    <div class="ml-side">
+      <canvas id="ml-zoom" aria-hidden="true"></canvas>
+      <h3 id="ml-t"></h3>
+      <p id="ml-d"></p>
+      <div class="ml-chips"></div>
+    </div>
+    <div hidden>
+      <span data-i18n="j.m.g.solo">Em toda partida</span>
+      <span data-i18n="j.m.g.duo">Só no modo dupla</span>
+      <span data-i18n="j.m.voce.t">Você</span>
+      <span data-i18n="j.m.voce.d">O ponto verde-água é onde você está agora. As linhas tracejadas saem dele até os lugares para onde dá para ir.</span>
+      <span data-i18n="j.m.destino.t">Destinos</span>
+      <span data-i18n="j.m.destino.d">Os pontos amarelos com número são os lugares para onde você pode ir nesta rodada. Clique no número, ou aperte a tecla dele, para viajar.</span>
+      <span data-i18n="j.m.visitado.t">Lugar conhecido</span>
+      <span data-i18n="j.m.visitado.d">Ponto claro com o nome em cima: um lugar por onde você já passou.</span>
+      <span data-i18n="j.m.tiro.t">Tiros</span>
+      <span data-i18n="j.m.tiro.d">Ondas laranja saindo de um lugar: alguém atirou ali na última rodada. Teve luta, e talvez tenha alguém ferido. Num destino, as ondas também avisam barulho vindo de lá.</span>
+      <span data-i18n="j.m.socorro.t">Socorro</span>
+      <span data-i18n="j.m.socorro.d">Anel vermelho piscando rápido: seu parceiro de dupla pediu socorro pelo rádio e está ali.</span>
+      <span data-i18n="j.m.radio.t">Mensagem de rádio</span>
+      <span data-i18n="j.m.radio.d">O radinho ao lado de um lugar mostra que seu parceiro mandou um aviso sobre ele, como um item que viu lá. A marca some na virada da rodada, ou antes, se alguém pegar o item ou você vasculhar o lugar.</span>
+      <span data-i18n="j.m.pista.t">Pista</span>
+      <span data-i18n="j.m.pista.d">A pegada marca o lugar para onde leva uma pista que está com você. Vá até lá e segure Rastrear.</span>
+      <span data-i18n="j.m.parceiro.t">Parceiro</span>
+      <span data-i18n="j.m.parceiro.d">O ponto azul com o nome é o seu parceiro de dupla.</span>
+    </div>
+  </div>
+</section>
+
 <!-- A LÓGICA DA ILHA -->
 <section class="g-sec" id="logica">
   <h2 class="bi-h2" data-i18n="j.l.title">A lógica da ilha</h2>
@@ -85,7 +132,7 @@
     </article>
     <article class="j-card">
       <h3 data-i18n="j.l.3t">Ouça a ilha</h3>
-      <p data-i18n="j.l.3">Tiros perto de você viram aviso e um anel laranja no mapa: ali teve luta, e talvez tenha alguém ferido. Atirar sem silenciador espanta os bichos do lugar, mas avisa todo mundo onde você está.</p>
+      <p data-i18n="j.l.3">Tiros perto de você viram aviso e ondas laranja no mapa: ali teve luta, e talvez tenha alguém ferido. Atirar sem silenciador espanta os bichos do lugar, mas avisa todo mundo onde você está.</p>
     </article>
     <article class="j-card">
       <h3 data-i18n="j.l.4t">Água e chuva</h3>
@@ -138,5 +185,6 @@
 <script src="lang.js"></script>
 <script src="zh-paginas.js"></script>
 <script src="paginas.js"></script>
+<script src="mapa-legenda.js"></script>
 </body>
 </html>

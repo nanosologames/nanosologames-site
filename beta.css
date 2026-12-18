@@ -20,4 +20,10 @@
 .b-video { position: relative; aspect-ratio: 16 / 9; max-width: 900px; border-radius: 8px; overflow: hidden; background: #000; }
 .b-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
+/* apoio no fim: primeiro jogar e avaliar; o apoio em dinheiro fica numa linha pequena */
+.beta-page .guide-cta { flex-direction: column; align-items: flex-start; }
+.beta-page .guide-cta .b-actions { margin-top: 0; }
+.beta-page .guide-cta p.b-more { font-size: 13.5px; color: var(--muted); }
+.b-more a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
 @media (max-width: 900px) { .b-clips > .b-clip { flex-basis: 100%; } }

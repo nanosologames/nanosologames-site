@@ -22,8 +22,10 @@ const B_EN = {
   "b.s3t": "Create an account.", "b.s3": "To play online with friends, level up and enter Ranked.",
   "b.how": "How to play",
   "b.trailer": "Trailer",
-  "b.support.p": "Enjoyed it? The beta is free and will stay free. Any support helps Burnt Island reach Steam.",
-  "b.support.btn": "Support the game",
+  "b.support.p": "The beta is free and will stay free. Right now the best help is playing a few matches and telling us what felt good and what didn't. Every update so far came from that kind of feedback.",
+  "b.support.rv": "Leave a review",
+  "b.support.hist": "See how the game evolved",
+  "b.support.more": "Want to go further? Our <a href=\"https://ko-fi.com/nanosologames\" target=\"_blank\" rel=\"noopener\">Ko-fi</a> follows the whole development, step by step.",
   "foot.made": "Made in Brazil.",
 };
 const B_ZH = {
@@ -49,8 +51,10 @@ const B_ZH = {
   "b.s3t": "创建账号。", "b.s3": "与朋友在线游玩、升级并参加排位赛。",
   "b.how": "玩法",
   "b.trailer": "预告片",
-  "b.support.p": "喜欢吗？测试版免费，并将一直免费。任何支持都能帮助 Burnt Island 登上 Steam。",
-  "b.support.btn": "支持游戏",
+  "b.support.p": "测试版免费，并将一直免费。现在最大的帮助，是玩几局，然后告诉我们哪些地方好玩、哪些不好。到目前为止的每一次更新，都来自这样的反馈。",
+  "b.support.rv": "留下评价",
+  "b.support.hist": "看看游戏如何成长",
+  "b.support.more": "想更进一步？我们的 <a href=\"https://ko-fi.com/nanosologames\" target=\"_blank\" rel=\"noopener\">Ko-fi</a> 会一步步记录整个开发过程。",
   "foot.made": "巴西制作。",
 };
 

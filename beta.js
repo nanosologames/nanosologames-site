@@ -23,6 +23,11 @@ const B_EN = {
   "b.how": "How to play",
   "b.trailer": "Trailer",
   "b.support.p": "The beta is free and will stay free. Right now the best help is playing a few matches and telling us what felt good and what didn't. Every update so far came from that kind of feedback.",
+  "b.bot.link": "Want your nickname in the game? Become a bot on the island",
+  "b.bot.title": "Become a bot on the island",
+  "b.bot.p": "Support us with US$ 3 or more on Ko-fi and write the nickname you want in the message. It joins the game as one of the survivors controlled by the game, drawn among the bots in every match.",
+  "b.bot.btn": "I want to be a bot",
+  "b.bot.note": "Up to 12 characters. Every name is reviewed before it goes into the game.",
   "b.support.rv": "Leave a review",
   "b.support.hist": "See how the game evolved",
   "b.support.more": "Want to go further? Our <a href=\"https://ko-fi.com/nanosologames\" target=\"_blank\" rel=\"noopener\">Ko-fi</a> follows the whole development, step by step.",
@@ -52,6 +57,11 @@ const B_ZH = {
   "b.how": "玩法",
   "b.trailer": "预告片",
   "b.support.p": "测试版免费，并将一直免费。现在最大的帮助，是玩几局，然后告诉我们哪些地方好玩、哪些不好。到目前为止的每一次更新，都来自这样的反馈。",
+  "b.bot.link": "想让你的昵称出现在游戏里？成为岛上的机器人",
+  "b.bot.title": "成为岛上的机器人",
+  "b.bot.p": "在 Ko-fi 上支持 3 美元或以上，并在留言中写下你想要的昵称。它会作为由游戏控制的幸存者之一进入游戏，在每局的机器人中随机出现。",
+  "b.bot.btn": "我想成为机器人",
+  "b.bot.note": "昵称最多 12 个字符。每个名字在进入游戏前都会经过审核。",
   "b.support.rv": "留下评价",
   "b.support.hist": "看看游戏如何成长",
   "b.support.more": "想更进一步？我们的 <a href=\"https://ko-fi.com/nanosologames\" target=\"_blank\" rel=\"noopener\">Ko-fi</a> 会一步步记录整个开发过程。",
@@ -70,6 +80,9 @@ const B_ZH = {
       const k = el.dataset.i18n;
       el.innerHTML = d[k] ?? PT[k];
     });
+    // virar bot: Apoia.se no português, Ko-fi no inglês e no chinês
+    const bb = document.getElementById("b-bot-btn");
+    if (bb) bb.href = lang === "pt" ? "https://apoia.se/nanosologames" : "https://ko-fi.com/nanosologames";
     const lg = document.getElementById("bi-logo");
     if (lg) lg.src = lg.dataset[lang] || lg.dataset.en;
   };

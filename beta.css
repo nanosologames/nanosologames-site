@@ -20,6 +20,16 @@
 .b-video { position: relative; aspect-ratio: 16 / 9; max-width: 900px; border-radius: 8px; overflow: hidden; background: #000; }
 .b-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
+/* chamada pequena embaixo do Jogar agora, leva ao bloco do bot */
+.b-botlink { display: inline-block; margin-top: 18px; padding: 8px 16px; border: 1px solid rgba(246,140,18,.55); border-radius: 999px; color: #f6a23a; font-size: 14.5px; font-weight: 600; text-decoration: none; background: rgba(246,140,18,.08); }
+.b-botlink:hover { background: rgba(246,140,18,.18); color: #ffd08a; }
+
+/* virar bot: um bloco com borda laranja, logo depois de Como começar */
+.b-bot { margin-top: 56px; padding: 28px 30px; border: 1px solid rgba(246,140,18,.45); border-radius: 8px; background: var(--ink-2); }
+.b-bot .bi-h2 { margin-top: 0; }
+.b-bot p { max-width: 680px; }
+.b-bot .b-more { margin-top: 14px; font-size: 13.5px; color: var(--muted); }
+
 /* apoio no fim: primeiro jogar e avaliar; o apoio em dinheiro fica numa linha pequena */
 .beta-page .guide-cta { flex-direction: column; align-items: flex-start; }
 .beta-page .guide-cta .b-actions { margin-top: 0; }

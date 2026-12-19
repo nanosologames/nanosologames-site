@@ -219,6 +219,18 @@ const EN = {
   "j.m.parceiro.d": "The blue dot with a name is your duo partner.",
   "j.cta.p": "Want the game's numbers, item by item, animal by animal?",
   "j.cta.btn": "Open the island guide",
+  // Jogar online (foto do lobby)
+  "o.toc": "Playing online",
+  "o.title": "Playing online",
+  "o.intro": "With an account, the Online button opens this screen. It has everything you need to play with other people.",
+  "o.1t": "Open rooms.",
+  "o.1": "The list on the left, with a solo and duo filter. Click an open room to join, or type the code a friend sent you.",
+  "o.2t": "Three ways in.",
+  "o.2": "Create room to call your friends, Any room to drop into the first one with a free spot, and Find a partner to let the game pair you up for duo.",
+  "o.3t": "Your matches and your rank.",
+  "o.3": "Below them are your latest online matches and your place in the ranking.",
+  "o.4t": "Friends.",
+  "o.4": "The list runs down the right side. A room invite stands out, with Join and Decline, and plays a sound when it arrives.",
 };
 
 const PT = {};

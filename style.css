@@ -217,3 +217,8 @@ a { color: inherit; }
   .cls p { font-size: 12.5px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .fauna img { transition: none; } }
+
+/* início: os vídeos curtos da beta logo depois da apresentação do jogo (estilo das figuras em beta.css) */
+.clips-home { padding: 70px 0 60px; background: var(--ink); color: #e9dfc8; }
+.clips-home .bi-h2 { text-align: center; margin: 0 0 34px; }
+.clips-cta { display: flex; justify-content: center; margin-top: 34px; }

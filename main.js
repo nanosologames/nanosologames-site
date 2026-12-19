@@ -77,6 +77,27 @@ const EN = {
   "fut.2t": "Regional tournaments", "fut.2": "Competitions by region and by country, to find the best players in each place.",
   "fut.3t": "Global in-person tournaments", "fut.3": "The best of each region face to face, at a live event with an audience, for the world title.",
   "fut.note": "It is a long road. Everyone who plays, shares and supports helps us get there.",
+  // vídeos da beta no início
+  "b.clips.title": "What waits for you on the island",
+  "b.c1t": "Hunt and cook",
+  "b.c1": "Raw meat barely fills you and makes you sick. Roasted on the camp stove, it keeps hunger away much longer.",
+  "b.c2t": "Bow and arrows",
+  "b.c2": "Regular, poisoned or fire arrows. Each one punishes in its own way.",
+  "b.c3t": "The island fights back",
+  "b.c3": "The pit viper bites and poisons. Jaguars, anacondas and caimans are out there too.",
+  "b.c7t": "Track them",
+  "b.c7": "Found a footprint? Hold Track and the map shows where that person went.",
+  "b.c4t": "Go fishing",
+  "b.c4": "Where there is water, hold Fish. Sometimes a fish bites, sometimes you pull up a can.",
+  "b.c5t": "Silencer",
+  "b.c5": "Fit it on the pistol and shoot without giving away where you are.",
+  "b.c6t": "Boil the water",
+  "b.c6": "Water from a can may be bad. Boiled on the camp stove, it becomes clean water.",
+  "b.c8t": "Force the crate",
+  "b.c8": "A locked crate holds good loot, but forcing it is loud. And noise draws animals.",
+  "b.c9t": "Watch where you reach",
+  "b.c9": "Cabinets, drawers and strange noises can hide spiders and scorpions. The bite is venomous.",
+  "clips.play": "Play the free beta",
 };
 const PT_EXTRA = { "cd.live": "A campanha termina em", "cd.over": "A campanha terminou. Obrigado!", "soon": "em breve", "beta.soon": "Em breve" };
 
@@ -172,3 +193,15 @@ document.getElementById("year").textContent = new Date().getFullYear();
 setupLinks();
 applyLang();
 setInterval(tick, 1000);
+
+// vídeos da beta no início: só carregam e tocam quando aparecem na tela (o início continua leve)
+(function () {
+  const vids = document.querySelectorAll(".clips-home video");
+  if (!vids.length) return;
+  if (!("IntersectionObserver" in window)) { vids.forEach(v => { v.preload = "auto"; v.play().catch(() => {}); }); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+  }), { rootMargin: "200px 0px" });
+  vids.forEach(v => io.observe(v));
+})();
